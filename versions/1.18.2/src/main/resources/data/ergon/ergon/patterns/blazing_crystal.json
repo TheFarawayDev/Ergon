@@ -1,0 +1,14 @@
+{
+  "tier": 4,
+  "primary": "#F5B642",
+  "accent": "#C9641A",
+  "style": "speckled",
+  "produces": {
+    "item": "powah:crystal_blazing"
+  },
+  "parents": [
+    "ergon:blaze",
+    "ergon:quartz"
+  ],
+  "chance": 0.2
+}

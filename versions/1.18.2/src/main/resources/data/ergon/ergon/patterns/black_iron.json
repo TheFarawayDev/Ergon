@@ -1,0 +1,14 @@
+{
+  "tier": 3,
+  "primary": "#3A3A40",
+  "accent": "#1E1E24",
+  "style": "barred",
+  "produces": {
+    "item": "extendedcrafting:black_iron_ingot"
+  },
+  "parents": [
+    "ergon:iron",
+    "ergon:ink"
+  ],
+  "chance": 0.3
+}

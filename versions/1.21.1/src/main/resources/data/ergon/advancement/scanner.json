@@ -1,0 +1,28 @@
+{
+  "parent": "ergon:chrysos",
+  "display": {
+    "icon": {
+      "id": "ergon:eidos_scanner"
+    },
+    "title": {
+      "translate": "advancements.ergon.scanner.title"
+    },
+    "description": {
+      "translate": "advancements.ergon.scanner.description"
+    }
+  },
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ergon:eidos_scanner"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

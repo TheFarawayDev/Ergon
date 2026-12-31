@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PP",
+    "PP"
+  ],
+  "key": {
+    "P": {
+      "item": "ergon:pelos_plate"
+    }
+  },
+  "result": {
+    "item": "ergon:pelos_casing",
+    "count": 1
+  }
+}

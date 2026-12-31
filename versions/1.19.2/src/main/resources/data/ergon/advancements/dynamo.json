@@ -1,0 +1,28 @@
+{
+  "parent": "ergon:root",
+  "display": {
+    "icon": {
+      "item": "ergon:pelos_dynamo"
+    },
+    "title": {
+      "translate": "advancements.ergon.dynamo.title"
+    },
+    "description": {
+      "translate": "advancements.ergon.dynamo.description"
+    }
+  },
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ergon:pelos_dynamo"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

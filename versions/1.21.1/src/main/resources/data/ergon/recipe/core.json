@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " P ",
+    "GRG",
+    " P "
+  ],
+  "key": {
+    "P": {
+      "item": "ergon:pelos_plate"
+    },
+    "G": {
+      "tag": "c:glass_blocks/colorless"
+    },
+    "R": {
+      "tag": "c:dusts/redstone"
+    }
+  },
+  "result": {
+    "id": "ergon:core",
+    "count": 4
+  }
+}

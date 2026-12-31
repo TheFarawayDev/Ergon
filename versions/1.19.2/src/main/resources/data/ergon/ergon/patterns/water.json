@@ -1,0 +1,16 @@
+{
+  "tier": 2,
+  "primary": "#3F76E4",
+  "accent": "#8FB6FF",
+  "style": "barred",
+  "produces": {
+    "fluid": "minecraft:water",
+    "amount": 1000
+  },
+  "ticks": 600,
+  "parents": [
+    "ergon:clay",
+    "ergon:sand"
+  ],
+  "chance": 0.4
+}

@@ -1,0 +1,14 @@
+{
+  "tier": 2,
+  "primary": "#C9DBE2",
+  "accent": "#8FA9B5",
+  "style": "barred",
+  "produces": {
+    "tag": "forge:ingots/tin"
+  },
+  "parents": [
+    "ergon:clay",
+    "ergon:cobblestone"
+  ],
+  "chance": 0.4
+}

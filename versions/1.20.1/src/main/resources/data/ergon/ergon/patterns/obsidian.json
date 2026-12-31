@@ -1,0 +1,14 @@
+{
+  "tier": 3,
+  "primary": "#1C1429",
+  "accent": "#4A3570",
+  "style": "speckled",
+  "produces": {
+    "item": "minecraft:obsidian"
+  },
+  "parents": [
+    "ergon:water",
+    "ergon:lava"
+  ],
+  "chance": 0.3
+}

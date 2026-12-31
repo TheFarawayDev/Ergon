@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "EFE",
+    "FKF",
+    "EFE"
+  ],
+  "key": {
+    "E": {
+      "tag": "c:ender_pearls"
+    },
+    "F": {
+      "item": "ergon:luminous_flux"
+    },
+    "K": {
+      "item": "ergon:chrysos_crystal"
+    }
+  },
+  "result": {
+    "id": "ergon:aether",
+    "count": 8
+  }
+}

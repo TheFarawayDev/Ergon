@@ -1,0 +1,28 @@
+{
+  "parent": "ergon:sideros",
+  "display": {
+    "icon": {
+      "item": "ergon:speed_module"
+    },
+    "title": {
+      "translate": "advancements.ergon.module.title"
+    },
+    "description": {
+      "translate": "advancements.ergon.module.description"
+    }
+  },
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ergon:speed_module"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

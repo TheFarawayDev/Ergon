@@ -1,0 +1,25 @@
+{
+  "tier": 3,
+  "primary": "#E9E9EE",
+  "accent": "#B9B9C4",
+  "style": "plain",
+  "produces": [
+    {
+      "tag": "forge:plastic"
+    },
+    {
+      "item": "pneumaticcraft:plastic"
+    },
+    {
+      "item": "mekanism:hdpe_sheet"
+    },
+    {
+      "item": "industrialforegoing:plastic"
+    }
+  ],
+  "parents": [
+    "ergon:slime",
+    "ergon:coal"
+  ],
+  "chance": 0.3
+}

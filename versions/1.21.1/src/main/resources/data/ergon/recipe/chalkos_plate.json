@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " M ",
+    "MCM",
+    " M "
+  ],
+  "key": {
+    "M": {
+      "tag": "c:ingots/copper"
+    },
+    "C": {
+      "item": "ergon:pelos_crystal"
+    }
+  },
+  "result": {
+    "id": "ergon:chalkos_plate",
+    "count": 2
+  }
+}

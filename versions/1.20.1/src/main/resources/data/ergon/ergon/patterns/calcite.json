@@ -1,0 +1,14 @@
+{
+  "tier": 2,
+  "primary": "#E4E5DF",
+  "accent": "#BEC0B9",
+  "style": "plain",
+  "produces": {
+    "item": "minecraft:calcite"
+  },
+  "parents": [
+    "ergon:bone",
+    "ergon:clay"
+  ],
+  "chance": 0.4
+}

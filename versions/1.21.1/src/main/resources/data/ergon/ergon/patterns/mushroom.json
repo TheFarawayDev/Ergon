@@ -1,0 +1,14 @@
+{
+  "tier": 2,
+  "primary": "#B08A6C",
+  "accent": "#C93C34",
+  "style": "speckled",
+  "produces": {
+    "item": "minecraft:brown_mushroom"
+  },
+  "parents": [
+    "ergon:dirt",
+    "ergon:wood"
+  ],
+  "chance": 0.4
+}

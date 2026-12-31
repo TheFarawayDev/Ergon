@@ -1,0 +1,14 @@
+{
+  "tier": 4,
+  "primary": "#3C6BE8",
+  "accent": "#1B3796",
+  "style": "barred",
+  "produces": {
+    "tag": "forge:gems/sapphire"
+  },
+  "parents": [
+    "ergon:lapis",
+    "ergon:quartz"
+  ],
+  "chance": 0.2
+}

@@ -1,0 +1,15 @@
+{
+  "tier": 3,
+  "primary": "#4A1C6E",
+  "accent": "#7E43A8",
+  "style": "barred",
+  "produces": {
+    "fluid": "exnihilosequentia:witch_water",
+    "amount": 1000
+  },
+  "parents": [
+    "ergon:soul_sand",
+    "ergon:water"
+  ],
+  "chance": 0.3
+}

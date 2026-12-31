@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TRT",
+    "PKP",
+    "TRT"
+  ],
+  "key": {
+    "T": {
+      "tag": "c:gems/quartz"
+    },
+    "R": {
+      "tag": "c:dusts/redstone"
+    },
+    "P": {
+      "item": "ergon:sideros_plate"
+    },
+    "K": {
+      "item": "ergon:sideros_crystal"
+    }
+  },
+  "result": {
+    "id": "ergon:efficiency_module",
+    "count": 2
+  }
+}

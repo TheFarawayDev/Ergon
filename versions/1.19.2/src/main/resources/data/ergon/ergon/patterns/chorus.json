@@ -1,0 +1,14 @@
+{
+  "tier": 4,
+  "primary": "#9A6E9A",
+  "accent": "#5C3B5C",
+  "style": "speckled",
+  "produces": {
+    "item": "minecraft:chorus_fruit"
+  },
+  "parents": [
+    "ergon:end_stone",
+    "ergon:cactus"
+  ],
+  "chance": 0.2
+}

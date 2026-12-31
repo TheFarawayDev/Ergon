@@ -1,0 +1,14 @@
+{
+  "tier": 2,
+  "primary": "#A34A3A",
+  "accent": "#6E2A22",
+  "style": "speckled",
+  "produces": {
+    "item": "quark:jasper"
+  },
+  "parents": [
+    "ergon:granite",
+    "ergon:clay"
+  ],
+  "chance": 0.4
+}

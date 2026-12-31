@@ -1,0 +1,14 @@
+{
+  "tier": 4,
+  "primary": "#59B7F0",
+  "accent": "#2466B0",
+  "style": "ringed",
+  "produces": {
+    "item": "botania:mana_pearl"
+  },
+  "parents": [
+    "ergon:ender",
+    "ergon:lapis"
+  ],
+  "chance": 0.2
+}

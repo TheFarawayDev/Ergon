@@ -1,0 +1,13 @@
+{
+  "tier": 1,
+  "primary": "#A4AABA",
+  "accent": "#7F8698",
+  "style": "plain",
+  "produces": {
+    "item": "minecraft:clay_ball",
+    "count": 2
+  },
+  "foundation": {
+    "item": "minecraft:clay_ball"
+  }
+}

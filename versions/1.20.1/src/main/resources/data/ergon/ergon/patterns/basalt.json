@@ -1,0 +1,14 @@
+{
+  "tier": 3,
+  "primary": "#5A5A60",
+  "accent": "#38383E",
+  "style": "barred",
+  "produces": {
+    "item": "minecraft:basalt"
+  },
+  "parents": [
+    "ergon:lava",
+    "ergon:gravel"
+  ],
+  "chance": 0.3
+}

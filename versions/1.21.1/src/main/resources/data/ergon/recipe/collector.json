@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PHP",
+    "TCT",
+    "PHP"
+  ],
+  "key": {
+    "P": {
+      "item": "ergon:chalkos_plate"
+    },
+    "H": {
+      "item": "minecraft:hopper"
+    },
+    "T": {
+      "tag": "c:chests/wooden"
+    },
+    "C": {
+      "item": "ergon:chalkos_casing"
+    }
+  },
+  "result": {
+    "id": "ergon:collector",
+    "count": 1
+  }
+}

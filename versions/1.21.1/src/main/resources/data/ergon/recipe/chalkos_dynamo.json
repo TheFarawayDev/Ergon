@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PWP",
+    "WXW",
+    "PCP"
+  ],
+  "key": {
+    "P": {
+      "item": "ergon:chalkos_plate"
+    },
+    "W": {
+      "tag": "c:ingots/copper"
+    },
+    "C": {
+      "item": "ergon:chalkos_casing"
+    },
+    "X": {
+      "item": "ergon:pelos_dynamo"
+    }
+  },
+  "result": {
+    "id": "ergon:chalkos_dynamo",
+    "count": 1
+  }
+}

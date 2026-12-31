@@ -1,0 +1,14 @@
+{
+  "tier": 4,
+  "primary": "#8A1F2B",
+  "accent": "#3E0A12",
+  "style": "speckled",
+  "produces": {
+    "item": "fluxnetworks:flux_dust"
+  },
+  "parents": [
+    "ergon:obsidian",
+    "ergon:redstone"
+  ],
+  "chance": 0.2
+}

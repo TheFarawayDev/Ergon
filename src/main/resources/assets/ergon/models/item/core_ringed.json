@@ -1,0 +1,9 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "ergon:item/core/crystal",
+    "layer1": "ergon:item/core/ringed",
+    "layer2": "ergon:item/core/frame",
+    "layer3": "ergon:item/core/contacts"
+  }
+}

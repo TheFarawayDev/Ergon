@@ -1,0 +1,14 @@
+{
+  "tier": 2,
+  "primary": "#D1BDB3",
+  "accent": "#A68F7F",
+  "style": "barred",
+  "produces": {
+    "item": "cuboidmod:protein_fiber"
+  },
+  "parents": [
+    "ergon:protein_paste",
+    "ergon:string"
+  ],
+  "chance": 0.4
+}

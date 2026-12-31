@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PWP",
+    "WXW",
+    "PCP"
+  ],
+  "key": {
+    "P": {
+      "item": "ergon:pelos_plate"
+    },
+    "W": {
+      "tag": "forge:ingots/copper"
+    },
+    "C": {
+      "item": "ergon:pelos_casing"
+    },
+    "X": {
+      "item": "minecraft:furnace"
+    }
+  },
+  "result": {
+    "item": "ergon:pelos_dynamo",
+    "count": 1
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "tier": 3,
+  "primary": "#E9E4DA",
+  "accent": "#BFB6A4",
+  "style": "speckled",
+  "produces": [
+    {
+      "tag": "forge:gems/niter"
+    },
+    {
+      "tag": "forge:dusts/niter"
+    },
+    {
+      "tag": "forge:dusts/saltpeter"
+    }
+  ],
+  "parents": [
+    "ergon:gunpowder",
+    "ergon:sand"
+  ],
+  "chance": 0.3
+}

@@ -1,0 +1,14 @@
+{
+  "tier": 2,
+  "primary": "#6A8233",
+  "accent": "#4C6124",
+  "style": "speckled",
+  "produces": {
+    "item": "minecraft:moss_block"
+  },
+  "parents": [
+    "ergon:water",
+    "ergon:dirt"
+  ],
+  "chance": 0.4
+}

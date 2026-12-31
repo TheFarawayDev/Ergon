@@ -1,0 +1,14 @@
+{
+  "tier": 4,
+  "primary": "#F08ACB",
+  "accent": "#B84E96",
+  "style": "plain",
+  "produces": {
+    "item": "industrialforegoing:pink_slime"
+  },
+  "parents": [
+    "ergon:slime",
+    "ergon:experience"
+  ],
+  "chance": 0.2
+}

@@ -1,0 +1,14 @@
+{
+  "tier": 4,
+  "primary": "#3F8FE8",
+  "accent": "#1D55A8",
+  "style": "ringed",
+  "produces": {
+    "tag": "forge:ingots/manasteel"
+  },
+  "parents": [
+    "ergon:iron",
+    "ergon:amethyst"
+  ],
+  "chance": 0.2
+}

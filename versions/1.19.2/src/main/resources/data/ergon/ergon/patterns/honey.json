@@ -1,0 +1,14 @@
+{
+  "tier": 2,
+  "primary": "#F5B12E",
+  "accent": "#B96A10",
+  "style": "barred",
+  "produces": {
+    "item": "minecraft:honeycomb"
+  },
+  "parents": [
+    "ergon:wheat",
+    "ergon:wood"
+  ],
+  "chance": 0.4
+}

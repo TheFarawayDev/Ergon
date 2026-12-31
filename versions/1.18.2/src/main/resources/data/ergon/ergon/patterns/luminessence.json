@@ -1,0 +1,14 @@
+{
+  "tier": 4,
+  "primary": "#FFF0A0",
+  "accent": "#E0B840",
+  "style": "speckled",
+  "produces": {
+    "item": "extendedcrafting:luminessence"
+  },
+  "parents": [
+    "ergon:glowstone",
+    "ergon:gunpowder"
+  ],
+  "chance": 0.2
+}

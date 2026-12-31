@@ -1,0 +1,12 @@
+{
+  "tier": 1,
+  "primary": "#A07C4B",
+  "accent": "#5C4626",
+  "style": "barred",
+  "produces": {
+    "item": "minecraft:oak_log"
+  },
+  "foundation": {
+    "tag": "minecraft:logs"
+  }
+}

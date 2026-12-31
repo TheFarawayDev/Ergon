@@ -1,0 +1,15 @@
+{
+  "tier": 3,
+  "primary": "#9A1C22",
+  "accent": "#5C0F14",
+  "style": "speckled",
+  "produces": {
+    "item": "minecraft:nether_wart",
+    "count": 2
+  },
+  "parents": [
+    "ergon:soul_sand",
+    "ergon:mushroom"
+  ],
+  "chance": 0.3
+}

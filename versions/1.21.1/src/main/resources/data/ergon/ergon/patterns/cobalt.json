@@ -1,0 +1,14 @@
+{
+  "tier": 4,
+  "primary": "#2F6FD0",
+  "accent": "#173F8A",
+  "style": "barred",
+  "produces": {
+    "tag": "c:ingots/cobalt"
+  },
+  "parents": [
+    "ergon:iron",
+    "ergon:netherrack"
+  ],
+  "chance": 0.2
+}

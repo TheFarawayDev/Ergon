@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TRT",
+    "PKP",
+    "TRT"
+  ],
+  "key": {
+    "T": {
+      "item": "minecraft:obsidian"
+    },
+    "R": {
+      "tag": "forge:dusts/redstone"
+    },
+    "P": {
+      "item": "ergon:sideros_plate"
+    },
+    "K": {
+      "item": "ergon:sideros_crystal"
+    }
+  },
+  "result": {
+    "item": "ergon:stability_module",
+    "count": 2
+  }
+}

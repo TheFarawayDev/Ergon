@@ -1,0 +1,14 @@
+{
+  "tier": 3,
+  "primary": "#C1443F",
+  "accent": "#7C1F24",
+  "style": "barred",
+  "produces": {
+    "tag": "forge:gems/cinnabar"
+  },
+  "parents": [
+    "ergon:redstone",
+    "ergon:glass"
+  ],
+  "chance": 0.3
+}

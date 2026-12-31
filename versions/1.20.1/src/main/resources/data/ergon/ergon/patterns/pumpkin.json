@@ -1,0 +1,14 @@
+{
+  "tier": 2,
+  "primary": "#E38A1D",
+  "accent": "#9A5510",
+  "style": "barred",
+  "produces": {
+    "item": "minecraft:pumpkin"
+  },
+  "parents": [
+    "ergon:wheat",
+    "ergon:dirt"
+  ],
+  "chance": 0.4
+}

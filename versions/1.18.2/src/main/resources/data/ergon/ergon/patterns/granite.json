@@ -1,0 +1,12 @@
+{
+  "tier": 1,
+  "primary": "#9A6B58",
+  "accent": "#6F4A3B",
+  "style": "speckled",
+  "produces": {
+    "item": "minecraft:granite"
+  },
+  "foundation": {
+    "item": "minecraft:granite"
+  }
+}

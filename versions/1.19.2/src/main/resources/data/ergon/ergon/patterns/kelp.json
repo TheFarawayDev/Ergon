@@ -1,0 +1,15 @@
+{
+  "tier": 2,
+  "primary": "#4F7F28",
+  "accent": "#2C4F1A",
+  "style": "barred",
+  "produces": {
+    "item": "minecraft:kelp",
+    "count": 2
+  },
+  "parents": [
+    "ergon:water",
+    "ergon:wheat"
+  ],
+  "chance": 0.4
+}

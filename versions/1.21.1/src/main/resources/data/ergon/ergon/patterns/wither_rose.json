@@ -1,0 +1,15 @@
+{
+  "tier": 5,
+  "primary": "#2A2B22",
+  "accent": "#14150F",
+  "style": "plain",
+  "produces": {
+    "item": "minecraft:wither_rose"
+  },
+  "condense": 16,
+  "parents": [
+    "ergon:ghast",
+    "ergon:chorus"
+  ],
+  "chance": 0.12
+}

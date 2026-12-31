@@ -1,0 +1,14 @@
+{
+  "tier": 4,
+  "primary": "#F4A51D",
+  "accent": "#FFE873",
+  "style": "barred",
+  "produces": {
+    "item": "minecraft:blaze_rod"
+  },
+  "parents": [
+    "ergon:glowstone",
+    "ergon:lava"
+  ],
+  "chance": 0.2
+}

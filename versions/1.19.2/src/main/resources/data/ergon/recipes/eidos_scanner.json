@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PEP",
+    "GKG",
+    "QCQ"
+  ],
+  "key": {
+    "P": {
+      "item": "ergon:chrysos_plate"
+    },
+    "E": {
+      "item": "minecraft:ender_eye"
+    },
+    "G": {
+      "tag": "forge:glass/colorless"
+    },
+    "K": {
+      "item": "ergon:chrysos_crystal"
+    },
+    "Q": {
+      "item": "minecraft:quartz_block"
+    },
+    "C": {
+      "item": "ergon:chrysos_casing"
+    }
+  },
+  "result": {
+    "item": "ergon:eidos_scanner",
+    "count": 1
+  }
+}

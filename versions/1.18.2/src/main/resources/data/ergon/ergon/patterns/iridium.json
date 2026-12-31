@@ -1,0 +1,14 @@
+{
+  "tier": 5,
+  "primary": "#E6EAF7",
+  "accent": "#AAB4DB",
+  "style": "barred",
+  "produces": {
+    "tag": "forge:ingots/iridium"
+  },
+  "parents": [
+    "ergon:diamond",
+    "ergon:gold"
+  ],
+  "chance": 0.12
+}

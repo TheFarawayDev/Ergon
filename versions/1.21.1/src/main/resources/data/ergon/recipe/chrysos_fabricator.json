@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PGP",
+    "GXG",
+    "PCP"
+  ],
+  "key": {
+    "P": {
+      "item": "ergon:chrysos_plate"
+    },
+    "G": {
+      "tag": "c:glass_blocks/colorless"
+    },
+    "C": {
+      "item": "ergon:chrysos_casing"
+    },
+    "X": {
+      "item": "ergon:sideros_fabricator"
+    }
+  },
+  "result": {
+    "id": "ergon:chrysos_fabricator",
+    "count": 1
+  }
+}

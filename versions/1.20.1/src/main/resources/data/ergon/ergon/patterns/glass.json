@@ -1,0 +1,14 @@
+{
+  "tier": 2,
+  "primary": "#D6EEF2",
+  "accent": "#A9D4DC",
+  "style": "plain",
+  "produces": {
+    "item": "minecraft:glass"
+  },
+  "parents": [
+    "ergon:sand",
+    "ergon:flint"
+  ],
+  "chance": 0.4
+}

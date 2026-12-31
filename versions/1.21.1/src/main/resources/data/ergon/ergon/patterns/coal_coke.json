@@ -1,0 +1,19 @@
+{
+  "tier": 3,
+  "primary": "#6A6A74",
+  "accent": "#3B3B44",
+  "style": "speckled",
+  "produces": [
+    {
+      "item": "immersiveengineering:coal_coke"
+    },
+    {
+      "tag": "c:coal_coke"
+    }
+  ],
+  "parents": [
+    "ergon:coal",
+    "ergon:brick"
+  ],
+  "chance": 0.3
+}

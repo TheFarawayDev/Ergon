@@ -1,0 +1,28 @@
+{
+  "parent": "ergon:sideros",
+  "display": {
+    "icon": {
+      "id": "ergon:core_reactor"
+    },
+    "title": {
+      "translate": "advancements.ergon.reactor.title"
+    },
+    "description": {
+      "translate": "advancements.ergon.reactor.description"
+    }
+  },
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ergon:core_reactor"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

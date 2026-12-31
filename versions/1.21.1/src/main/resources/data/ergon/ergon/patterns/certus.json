@@ -1,0 +1,14 @@
+{
+  "tier": 3,
+  "primary": "#BFE0F0",
+  "accent": "#7FAFCB",
+  "style": "barred",
+  "produces": {
+    "tag": "c:gems/certus_quartz"
+  },
+  "parents": [
+    "ergon:quartz",
+    "ergon:glass"
+  ],
+  "chance": 0.3
+}

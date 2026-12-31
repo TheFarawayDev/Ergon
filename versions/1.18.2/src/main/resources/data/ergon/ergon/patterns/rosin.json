@@ -1,0 +1,14 @@
+{
+  "tier": 3,
+  "primary": "#E08B2A",
+  "accent": "#9A5310",
+  "style": "ringed",
+  "produces": {
+    "item": "thermal:rosin"
+  },
+  "parents": [
+    "ergon:honey",
+    "ergon:wood"
+  ],
+  "chance": 0.3
+}

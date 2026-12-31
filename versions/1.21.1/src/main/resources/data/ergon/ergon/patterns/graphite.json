@@ -1,0 +1,19 @@
+{
+  "tier": 3,
+  "primary": "#4C4F55",
+  "accent": "#2E3035",
+  "style": "barred",
+  "produces": [
+    {
+      "tag": "c:ingots/graphite"
+    },
+    {
+      "tag": "c:ingots/hop_graphite"
+    }
+  ],
+  "parents": [
+    "ergon:coal",
+    "ergon:obsidian"
+  ],
+  "chance": 0.3
+}

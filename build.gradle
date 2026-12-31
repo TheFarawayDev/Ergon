@@ -1,0 +1,200 @@
+plugins {
+    id 'net.neoforged.moddev' version '2.0.152' apply false
+    id 'net.neoforged.moddev.legacyforge' version '2.0.152' apply false
+}
+
+/*
+ * The Java in /src is shared by every Minecraft version. Lines that differ are wrapped in
+ *     //#if MC>=12001 ... //#else ... //#endif
+ * and lines that are off in the default version (1.18.2) start with "//$$ ".
+ * This turns the shared source into plain Java for one version.
+ */
+@CacheableTask
+abstract class PreprocessTask extends DefaultTask {
+    @InputDirectory @PathSensitive(PathSensitivity.RELATIVE) abstract DirectoryProperty getSource()
+    @Input abstract Property<Integer> getMc()
+    @Input abstract ListProperty<List<String>> getReplacements()
+    @OutputDirectory abstract DirectoryProperty getOutput()
+
+    @TaskAction void run() {
+        File from = source.get().asFile, to = output.get().asFile
+        to.deleteDir()
+        from.eachFileRecurse(groovy.io.FileType.FILES) { f ->
+            File out = new File(to, from.toPath().relativize(f.toPath()).toString())
+            out.parentFile.mkdirs()
+            out.setText(convert(f.getText('UTF-8'), f.name), 'UTF-8')
+        }
+    }
+
+    boolean test(String c) {
+        def m = c.trim() =~ /^MC\s*(>=|<=|==|<|>)\s*(\d+)$/
+        if (!m.find()) throw new GradleException("Bad condition: $c")
+        int n = m.group(2) as int, v = mc.get()
+        switch (m.group(1)) {
+            case '>=': return v >= n
+            case '<=': return v <= n
+            case '==': return v == n
+            case '<': return v < n
+            default: return v > n
+        }
+    }
+
+    String convert(String text, String name) {
+        def out = new StringBuilder()
+        def stack = new ArrayDeque<boolean[]>() // {active, anyBranchTaken, parentActive}
+        text.split('\r?\n', -1).each { line ->
+            String t = line.trim()
+            if (t.startsWith('//#if ')) {
+                boolean parent = stack.isEmpty() || stack.peek()[0]
+                boolean c = test(t.substring(6))
+                stack.push([parent && c, c, parent] as boolean[])
+                out.append('\n')
+            } else if (t.startsWith('//#elseif ')) {
+                def s = stack.peek(); boolean c = !s[1] && test(t.substring(10))
+                s[0] = s[2] && c; s[1] = s[1] || c
+                out.append('\n')
+            } else if (t == '//#else') {
+                def s = stack.peek(); s[0] = s[2] && !s[1]; s[1] = true
+                out.append('\n')
+            } else if (t == '//#endif') {
+                stack.pop(); out.append('\n')
+            } else if (!stack.isEmpty() && !stack.peek()[0]) {
+                out.append('\n')
+            } else {
+                out.append(line.replaceFirst(/^(\s*)\/\/\$\$ ?/, '$1')).append('\n')
+            }
+        }
+        if (!stack.isEmpty()) throw new GradleException("Unclosed //#if in $name")
+        String r = out.toString()
+        replacements.get().each { r = r.replace(it[0], it[1]) }
+        return r
+    }
+}
+
+subprojects {
+    // Windows can't run the setup tools from very long folder paths. If the project sits in one,
+    // set ERGON_BUILD_ROOT to a short folder and all build output goes there.
+    String shortRoot = System.getenv('ERGON_BUILD_ROOT')
+    if (shortRoot) layout.buildDirectory = new File(shortRoot, "$name/build")
+    def runRoot = shortRoot ? new File(shortRoot, "$name/run") : file('run')
+
+    boolean neo = project.mc_number.toInteger() >= 12100
+    apply plugin: 'java'
+    apply plugin: neo ? 'net.neoforged.moddev' : 'net.neoforged.moddev.legacyforge'
+
+    group = mod_group
+    version = mod_version
+    base.archivesName = "ergon-${neo ? 'neoforge' : 'forge'}-$minecraft_version"
+    java.toolchain.languageVersion = JavaLanguageVersion.of(neo ? 21 : 17)
+
+    repositories {
+        mavenCentral()
+        maven { url = 'https://maven.blamejared.com/' }
+        // -PextraMods=<folder>: also run with the mod jars in it, to test alongside them.
+        if (project.hasProperty('extraMods')) flatDir { dirs project.property('extraMods') }
+    }
+
+    def names = []
+    if (minecraft_version != '1.18.2') names << ['ForgeRegistries.BLOCK_ENTITIES', 'ForgeRegistries.BLOCK_ENTITY_TYPES'] << ['ForgeRegistries.CONTAINERS', 'ForgeRegistries.MENU_TYPES'] << ['ForgeRegistries.ENTITIES', 'ForgeRegistries.ENTITY_TYPES']
+    if (project.mc_number.toInteger() >= 12001) {
+        ['ITEM', 'BLOCK', 'BLOCK_ENTITY_TYPE', 'MENU', 'RECIPE_SERIALIZER', 'CREATIVE_MODE_TAB', 'FLUID'].each { names << ["Registry.${it}_REGISTRY".toString(), "Registries.$it".toString()] }
+        names += [
+                ['import net.minecraft.core.Registry;', 'import net.minecraft.core.registries.BuiltInRegistries; import net.minecraft.core.registries.Registries;'],
+                [' Registry.ITEM', ' BuiltInRegistries.ITEM'], ['(Registry.ITEM', '(BuiltInRegistries.ITEM'],
+                [' Registry.FLUID', ' BuiltInRegistries.FLUID'], ['(Registry.FLUID', '(BuiltInRegistries.FLUID'],
+                ['player.level.', 'player.level().'], ['player.level,', 'player.level(),'],
+        ]
+    }
+    if (neo) names += [
+            ['net.minecraftforge.energy', 'net.neoforged.neoforge.energy'],
+            ['net.minecraftforge.registries', 'net.neoforged.neoforge.registries'],
+            ['net.minecraftforge.common.MinecraftForge', 'net.neoforged.neoforge.common.NeoForge'],
+            ['net.minecraftforge.api.distmarker', 'net.neoforged.api.distmarker'],
+            ['net.minecraftforge.fml', 'net.neoforged.fml'],
+            ['net.minecraftforge.eventbus.api', 'net.neoforged.bus.api'],
+            ['net.minecraftforge.items', 'net.neoforged.neoforge.items'],
+            ['net.minecraftforge.fluids', 'net.neoforged.neoforge.fluids'],
+            ['net.minecraftforge.common', 'net.neoforged.neoforge.common'],
+            ['net.minecraftforge.event', 'net.neoforged.neoforge.event'],
+            ['net.minecraftforge.client', 'net.neoforged.neoforge.client'],
+            ['ForgeConfigSpec', 'ModConfigSpec'],
+    ]
+
+    ['main', 'devtest'].each { set ->
+        if (set != 'main') sourceSets.create(set)
+        def srcDir = rootProject.file("src/$set/java")
+        srcDir.mkdirs()
+        def pre = tasks.register(set == 'main' ? 'preprocess' : "preprocess${set.capitalize()}", PreprocessTask) {
+            source = srcDir
+            mc = project.mc_number.toInteger()
+            replacements = names
+            output = layout.buildDirectory.dir("preprocessed/$set")
+        }
+        sourceSets[set].java.setSrcDirs([pre])
+    }
+    sourceSets.main.resources.setSrcDirs([rootProject.file('src/main/resources'), 'src/main/resources'])
+    sourceSets.devtest.resources.setSrcDirs([rootProject.file('src/devtest/resources')])
+    sourceSets.devtest.compileClasspath += sourceSets.main.compileClasspath + sourceSets.main.output
+    sourceSets.devtest.runtimeClasspath += sourceSets.main.runtimeClasspath + sourceSets.main.output
+
+    def ext = extensions.getByName(neo ? 'neoForge' : 'legacyForge')
+    ext.version = loader_version
+    ext.mods {
+        ergon { sourceSet sourceSets.main }
+        ergondevtest { sourceSet sourceSets.devtest }
+    }
+    ext.runs {
+        client {
+            client()
+            gameDirectory = runRoot
+            loadedMods = [ext.mods.ergon]
+        }
+        // Boots the game, plays through the mod by itself, takes screenshots and quits.
+        devtest {
+            client()
+            gameDirectory = new File(runRoot, 'devtest')
+            loadedMods = [ext.mods.ergon, ext.mods.ergondevtest]
+        }
+    }
+
+    dependencies {
+        if (neo) {
+            compileOnly "mezz.jei:jei-$minecraft_version-neoforge-api:$jei_version"
+            compileOnly "mezz.jei:jei-$minecraft_version-common-api:$jei_version"
+        } else {
+            compileOnly "mezz.jei:jei-$minecraft_version-common-api:$jei_version"
+            modCompileOnly "mezz.jei:jei-$minecraft_version-forge-api:$jei_version"
+            if (project.hasProperty('withJei')) modRuntimeOnly "mezz.jei:jei-$minecraft_version-forge:$jei_version"
+        }
+        if (project.hasProperty('extraMods')) file(project.property('extraMods')).listFiles().findAll { it.name.endsWith('.jar') }.each { jar ->
+            def name = jar.name[0..-5], cut = name.lastIndexOf('-')
+            add(neo ? 'runtimeOnly' : 'modRuntimeOnly', "extra:${name[0..<cut]}:${name[cut + 1..-1]}")
+        }
+        if (neo && project.hasProperty('withJei')) runtimeOnly "mezz.jei:jei-$minecraft_version-neoforge:$jei_version"
+    }
+
+    // The self-test as a jar, for dropping into a copy of a real modpack.
+    java.registerFeature('devtest') { usingSourceSet(sourceSets.devtest) }
+    if (!neo) obfuscation.reobfuscate(tasks.named('devtestJar'), sourceSets.devtest)
+
+    tasks.withType(JavaCompile).configureEach {
+        options.encoding = 'UTF-8'
+        options.compilerArgs << '-Xlint:-removal' << '-Xlint:-deprecation'
+    }
+
+    def props = [version: mod_version, forge_range: loader_range, mc_range: minecraft_range]
+    tasks.named('processResources') {
+        inputs.properties props
+        filesMatching(['META-INF/mods.toml', 'META-INF/neoforge.mods.toml']) { expand props }
+    }
+    tasks.named('jar') {
+        manifest.attributes('Implementation-Title': 'Ergon', 'Implementation-Version': mod_version, 'Implementation-Vendor': 'TheFarawayDev')
+        from(rootProject.file('LICENSE'))
+    }
+    // Finished jars for every version land in /dist.
+    def finished = tasks.register('collect', Copy) {
+        from(neo ? tasks.named('jar') : tasks.named('reobfJar'))
+        into rootProject.file('dist')
+    }
+    tasks.named('build') { finalizedBy finished }
+}

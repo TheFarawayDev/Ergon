@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RRR",
+    "RKR",
+    "RRR"
+  ],
+  "key": {
+    "R": {
+      "tag": "forge:dusts/redstone"
+    },
+    "K": {
+      "item": "ergon:chalkos_crystal"
+    }
+  },
+  "result": {
+    "item": "ergon:charged_flux",
+    "count": 8
+  }
+}

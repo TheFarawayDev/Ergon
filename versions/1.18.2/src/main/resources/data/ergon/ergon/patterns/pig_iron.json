@@ -1,0 +1,14 @@
+{
+  "tier": 3,
+  "primary": "#EBA79C",
+  "accent": "#B5685C",
+  "style": "barred",
+  "produces": {
+    "tag": "forge:ingots/pig_iron"
+  },
+  "parents": [
+    "ergon:iron",
+    "ergon:honey"
+  ],
+  "chance": 0.3
+}

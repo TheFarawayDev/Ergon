@@ -1,0 +1,21 @@
+{
+  "tier": 2,
+  "primary": "#C0B3A6",
+  "accent": "#A49383",
+  "style": "speckled",
+  "produces": [
+    {
+      "item": "cuboidmod:silica_dust",
+      "count": 2
+    },
+    {
+      "tag": "c:dusts/silica",
+      "count": 2
+    }
+  ],
+  "parents": [
+    "ergon:sand",
+    "ergon:cobblestone"
+  ],
+  "chance": 0.4
+}

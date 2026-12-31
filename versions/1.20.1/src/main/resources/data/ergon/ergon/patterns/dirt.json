@@ -1,0 +1,13 @@
+{
+  "tier": 1,
+  "primary": "#8A6142",
+  "accent": "#5F4029",
+  "style": "speckled",
+  "produces": {
+    "item": "minecraft:dirt"
+  },
+  "ticks": 300,
+  "foundation": {
+    "item": "minecraft:dirt"
+  }
+}

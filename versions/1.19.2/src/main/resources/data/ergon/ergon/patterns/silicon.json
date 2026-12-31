@@ -1,0 +1,14 @@
+{
+  "tier": 3,
+  "primary": "#5C5A66",
+  "accent": "#35333D",
+  "style": "plain",
+  "produces": {
+    "tag": "forge:silicon"
+  },
+  "parents": [
+    "ergon:quartz",
+    "ergon:coal"
+  ],
+  "chance": 0.3
+}

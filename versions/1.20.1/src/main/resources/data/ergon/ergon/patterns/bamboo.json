@@ -1,0 +1,15 @@
+{
+  "tier": 2,
+  "primary": "#7FA83A",
+  "accent": "#4F6E1E",
+  "style": "barred",
+  "produces": {
+    "item": "minecraft:bamboo",
+    "count": 4
+  },
+  "parents": [
+    "ergon:water",
+    "ergon:wood"
+  ],
+  "chance": 0.4
+}

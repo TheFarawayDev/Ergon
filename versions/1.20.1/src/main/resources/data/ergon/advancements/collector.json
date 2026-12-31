@@ -1,0 +1,28 @@
+{
+  "parent": "ergon:crystal",
+  "display": {
+    "icon": {
+      "item": "ergon:collector"
+    },
+    "title": {
+      "translate": "advancements.ergon.collector.title"
+    },
+    "description": {
+      "translate": "advancements.ergon.collector.description"
+    }
+  },
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ergon:collector"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "tier": 5,
+  "primary": "#7A3FD0",
+  "accent": "#3D1A78",
+  "style": "speckled",
+  "produces": [
+    {
+      "tag": "c:ingots/draconium"
+    },
+    {
+      "tag": "c:dusts/draconium"
+    }
+  ],
+  "parents": [
+    "ergon:ender",
+    "ergon:diamond"
+  ],
+  "chance": 0.12
+}

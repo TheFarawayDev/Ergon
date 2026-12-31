@@ -1,0 +1,15 @@
+{
+  "tier": 3,
+  "primary": "#C61A09",
+  "accent": "#6E0A04",
+  "style": "speckled",
+  "produces": {
+    "item": "minecraft:redstone",
+    "count": 4
+  },
+  "parents": [
+    "ergon:copper",
+    "ergon:lava"
+  ],
+  "chance": 0.3
+}

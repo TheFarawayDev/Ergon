@@ -1,0 +1,28 @@
+{
+  "parent": "ergon:synthesis",
+  "display": {
+    "icon": {
+      "id": "ergon:sideros_fabricator"
+    },
+    "title": {
+      "translate": "advancements.ergon.sideros.title"
+    },
+    "description": {
+      "translate": "advancements.ergon.sideros.description"
+    }
+  },
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ergon:sideros_fabricator"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "tier": 5,
+  "primary": "#F4F7E6",
+  "accent": "#B9D3E6",
+  "style": "speckled",
+  "produces": {
+    "item": "minecraft:nether_star"
+  },
+  "ticks": 24000,
+  "condense": 8,
+  "parents": [
+    "ergon:ghast",
+    "ergon:blaze"
+  ],
+  "chance": 0.08
+}

@@ -1,0 +1,14 @@
+{
+  "tier": 2,
+  "primary": "#E07C54",
+  "accent": "#4FAB90",
+  "style": "ringed",
+  "produces": {
+    "item": "minecraft:copper_ingot"
+  },
+  "parents": [
+    "ergon:clay",
+    "ergon:flint"
+  ],
+  "chance": 0.4
+}

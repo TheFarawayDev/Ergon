@@ -1,0 +1,15 @@
+{
+  "tier": 5,
+  "primary": "#0F3A44",
+  "accent": "#2BC4C9",
+  "style": "speckled",
+  "produces": {
+    "item": "minecraft:echo_shard"
+  },
+  "condense": 16,
+  "parents": [
+    "ergon:ender",
+    "ergon:soul_sand"
+  ],
+  "chance": 0.12
+}

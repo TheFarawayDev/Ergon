@@ -1,0 +1,14 @@
+{
+  "tier": 5,
+  "primary": "#A8F0F4",
+  "accent": "#4FA8C0",
+  "style": "barred",
+  "produces": {
+    "item": "extendedcrafting:crystaltine_ingot"
+  },
+  "parents": [
+    "ergon:diamond",
+    "ergon:lapis"
+  ],
+  "chance": 0.12
+}

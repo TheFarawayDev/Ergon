@@ -1,0 +1,14 @@
+{
+  "tier": 3,
+  "primary": "#A9AFA4",
+  "accent": "#7A8078",
+  "style": "barred",
+  "produces": {
+    "item": "create:andesite_alloy"
+  },
+  "parents": [
+    "ergon:iron",
+    "ergon:cobblestone"
+  ],
+  "chance": 0.3
+}

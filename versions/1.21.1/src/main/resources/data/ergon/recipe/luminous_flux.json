@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GFG",
+    "FKF",
+    "GFG"
+  ],
+  "key": {
+    "G": {
+      "tag": "c:dusts/glowstone"
+    },
+    "F": {
+      "item": "ergon:charged_flux"
+    },
+    "K": {
+      "item": "ergon:sideros_crystal"
+    }
+  },
+  "result": {
+    "id": "ergon:luminous_flux",
+    "count": 8
+  }
+}

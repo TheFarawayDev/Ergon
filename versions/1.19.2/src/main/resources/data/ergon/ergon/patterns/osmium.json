@@ -1,0 +1,14 @@
+{
+  "tier": 3,
+  "primary": "#B4C8DC",
+  "accent": "#7E98B5",
+  "style": "ringed",
+  "produces": {
+    "tag": "forge:ingots/osmium"
+  },
+  "parents": [
+    "ergon:iron",
+    "ergon:lapis"
+  ],
+  "chance": 0.3
+}

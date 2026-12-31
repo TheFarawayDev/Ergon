@@ -1,0 +1,28 @@
+{
+  "parent": "ergon:crystal",
+  "display": {
+    "icon": {
+      "id": "ergon:synthesis_chamber"
+    },
+    "title": {
+      "translate": "advancements.ergon.synthesis.title"
+    },
+    "description": {
+      "translate": "advancements.ergon.synthesis.description"
+    }
+  },
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ergon:synthesis_chamber"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "tier": 4,
+  "primary": "#D08A62",
+  "accent": "#9A5A3A",
+  "style": "barred",
+  "produces": {
+    "tag": "c:ingots/constantan"
+  },
+  "parents": [
+    [
+      "ergon:copper",
+      "ergon:nickel"
+    ],
+    [
+      "ergon:copper",
+      "ergon:iron"
+    ]
+  ],
+  "chance": 0.2
+}

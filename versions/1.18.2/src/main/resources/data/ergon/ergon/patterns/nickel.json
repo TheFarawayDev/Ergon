@@ -1,0 +1,14 @@
+{
+  "tier": 3,
+  "primary": "#DAD7A8",
+  "accent": "#A5A16E",
+  "style": "barred",
+  "produces": {
+    "tag": "forge:ingots/nickel"
+  },
+  "parents": [
+    "ergon:iron",
+    "ergon:flint"
+  ],
+  "chance": 0.3
+}

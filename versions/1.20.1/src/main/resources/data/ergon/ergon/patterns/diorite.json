@@ -1,0 +1,12 @@
+{
+  "tier": 1,
+  "primary": "#CFCFD1",
+  "accent": "#98989B",
+  "style": "speckled",
+  "produces": {
+    "item": "minecraft:diorite"
+  },
+  "foundation": {
+    "item": "minecraft:diorite"
+  }
+}

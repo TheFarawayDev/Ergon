@@ -1,0 +1,14 @@
+{
+  "tier": 2,
+  "primary": "#9CC0FA",
+  "accent": "#6F98DE",
+  "style": "barred",
+  "produces": {
+    "item": "minecraft:ice"
+  },
+  "parents": [
+    "ergon:water",
+    "ergon:snow"
+  ],
+  "chance": 0.4
+}

@@ -1,0 +1,28 @@
+{
+  "parent": "ergon:core",
+  "display": {
+    "icon": {
+      "id": "ergon:pelos_fabricator"
+    },
+    "title": {
+      "translate": "advancements.ergon.fabricator.title"
+    },
+    "description": {
+      "translate": "advancements.ergon.fabricator.description"
+    }
+  },
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ergon:pelos_fabricator"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

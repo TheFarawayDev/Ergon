@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " M ",
+    "MCM",
+    " M "
+  ],
+  "key": {
+    "M": {
+      "tag": "forge:ingots/gold"
+    },
+    "C": {
+      "item": "ergon:sideros_crystal"
+    }
+  },
+  "result": {
+    "item": "ergon:chrysos_plate",
+    "count": 2
+  }
+}

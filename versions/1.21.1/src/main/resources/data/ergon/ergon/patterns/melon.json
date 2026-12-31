@@ -1,0 +1,14 @@
+{
+  "tier": 2,
+  "primary": "#D8423C",
+  "accent": "#4F9A2F",
+  "style": "speckled",
+  "produces": {
+    "item": "minecraft:melon"
+  },
+  "parents": [
+    "ergon:water",
+    "ergon:wheat"
+  ],
+  "chance": 0.4
+}

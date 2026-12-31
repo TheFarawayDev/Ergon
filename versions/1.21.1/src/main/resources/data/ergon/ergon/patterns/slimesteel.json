@@ -1,0 +1,14 @@
+{
+  "tier": 3,
+  "primary": "#46D8D0",
+  "accent": "#1E8A8C",
+  "style": "ringed",
+  "produces": {
+    "tag": "c:ingots/slimesteel"
+  },
+  "parents": [
+    "ergon:iron",
+    "ergon:slime"
+  ],
+  "chance": 0.3
+}

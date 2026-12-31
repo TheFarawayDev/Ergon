@@ -1,0 +1,14 @@
+{
+  "tier": 2,
+  "primary": "#846463",
+  "accent": "#5B4B6D",
+  "style": "plain",
+  "produces": {
+    "item": "cuboidmod:protein_paste"
+  },
+  "parents": [
+    "ergon:water",
+    "ergon:bone"
+  ],
+  "chance": 0.4
+}

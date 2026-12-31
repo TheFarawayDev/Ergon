@@ -1,0 +1,20 @@
+{
+  "tier": 5,
+  "primary": "#2FB8A0",
+  "accent": "#125C52",
+  "style": "speckled",
+  "produces": {
+    "item": "mekanism:pellet_polonium"
+  },
+  "parents": [
+    [
+      "ergon:uranium",
+      "ergon:diamond"
+    ],
+    [
+      "ergon:emerald",
+      "ergon:diamond"
+    ]
+  ],
+  "chance": 0.12
+}

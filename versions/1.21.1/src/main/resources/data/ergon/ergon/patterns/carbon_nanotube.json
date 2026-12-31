@@ -1,0 +1,14 @@
+{
+  "tier": 3,
+  "primary": "#606060",
+  "accent": "#2E2E33",
+  "style": "barred",
+  "produces": {
+    "item": "cuboidmod:carbon_nanotube"
+  },
+  "parents": [
+    "ergon:coal",
+    "ergon:cellulose"
+  ],
+  "chance": 0.3
+}

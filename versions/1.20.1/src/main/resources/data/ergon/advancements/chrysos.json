@@ -1,0 +1,28 @@
+{
+  "parent": "ergon:sideros",
+  "display": {
+    "icon": {
+      "item": "ergon:chrysos_fabricator"
+    },
+    "title": {
+      "translate": "advancements.ergon.chrysos.title"
+    },
+    "description": {
+      "translate": "advancements.ergon.chrysos.description"
+    }
+  },
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ergon:chrysos_fabricator"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

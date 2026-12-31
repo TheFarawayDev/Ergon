@@ -1,0 +1,14 @@
+{
+  "tier": 3,
+  "primary": "#8CABB2",
+  "accent": "#56707A",
+  "style": "ringed",
+  "produces": {
+    "tag": "forge:ingots/notsogudium"
+  },
+  "parents": [
+    "ergon:iron",
+    "ergon:silica"
+  ],
+  "chance": 0.3
+}

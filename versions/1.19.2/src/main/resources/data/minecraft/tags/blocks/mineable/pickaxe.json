@@ -1,0 +1,25 @@
+{
+  "values": [
+    "ergon:pelos_casing",
+    "ergon:chalkos_casing",
+    "ergon:sideros_casing",
+    "ergon:chrysos_casing",
+    "ergon:adamas_casing",
+    "ergon:pelos_fabricator",
+    "ergon:chalkos_fabricator",
+    "ergon:sideros_fabricator",
+    "ergon:chrysos_fabricator",
+    "ergon:adamas_fabricator",
+    "ergon:pelos_dynamo",
+    "ergon:chalkos_dynamo",
+    "ergon:sideros_dynamo",
+    "ergon:chrysos_dynamo",
+    "ergon:adamas_dynamo",
+    "ergon:synthesis_chamber",
+    "ergon:eidos_scanner",
+    "ergon:collector",
+    "ergon:core_condenser",
+    "ergon:core_reactor",
+    "ergon:compactor"
+  ]
+}

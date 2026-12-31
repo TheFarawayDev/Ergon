@@ -1,0 +1,14 @@
+{
+  "tier": 2,
+  "primary": "#7CC46B",
+  "accent": "#4F9A44",
+  "style": "plain",
+  "produces": {
+    "item": "minecraft:slime_ball"
+  },
+  "parents": [
+    "ergon:clay",
+    "ergon:wheat"
+  ],
+  "chance": 0.4
+}

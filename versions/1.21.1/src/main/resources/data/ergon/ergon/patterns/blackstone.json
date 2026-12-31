@@ -1,0 +1,14 @@
+{
+  "tier": 3,
+  "primary": "#3A3440",
+  "accent": "#221E26",
+  "style": "speckled",
+  "produces": {
+    "item": "minecraft:blackstone"
+  },
+  "parents": [
+    "ergon:lava",
+    "ergon:cobblestone"
+  ],
+  "chance": 0.3
+}

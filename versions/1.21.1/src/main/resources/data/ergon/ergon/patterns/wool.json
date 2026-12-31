@@ -1,0 +1,14 @@
+{
+  "tier": 2,
+  "primary": "#F7F7F7",
+  "accent": "#DADADA",
+  "style": "speckled",
+  "produces": {
+    "item": "minecraft:white_wool"
+  },
+  "parents": [
+    "ergon:string",
+    "ergon:wheat"
+  ],
+  "chance": 0.4
+}

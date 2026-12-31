@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "item": "ergon:pelos_plate"
+    },
+    "title": {
+      "translate": "advancements.ergon.root.title"
+    },
+    "description": {
+      "translate": "advancements.ergon.root.description"
+    },
+    "background": "ergon:textures/block/machine_bottom.png",
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ergon:pelos_plate"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "tier": 1,
+  "primary": "#EFEFEF",
+  "accent": "#C9C9D2",
+  "style": "speckled",
+  "produces": {
+    "item": "minecraft:string"
+  },
+  "foundation": {
+    "item": "minecraft:string"
+  }
+}

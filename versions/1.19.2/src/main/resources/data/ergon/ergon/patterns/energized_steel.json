@@ -1,0 +1,14 @@
+{
+  "tier": 4,
+  "primary": "#E9C27A",
+  "accent": "#A87A30",
+  "style": "ringed",
+  "produces": {
+    "item": "powah:steel_energized"
+  },
+  "parents": [
+    "ergon:iron",
+    "ergon:gold"
+  ],
+  "chance": 0.2
+}

@@ -1,0 +1,14 @@
+{
+  "tier": 2,
+  "primary": "#A02C3A",
+  "accent": "#5C0F1C",
+  "style": "ringed",
+  "produces": {
+    "item": "minecraft:spider_eye"
+  },
+  "parents": [
+    "ergon:string",
+    "ergon:bone"
+  ],
+  "chance": 0.4
+}

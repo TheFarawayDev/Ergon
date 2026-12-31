@@ -1,0 +1,12 @@
+{
+  "tier": 1,
+  "primary": "#EDEAD6",
+  "accent": "#C2BD9C",
+  "style": "barred",
+  "produces": {
+    "item": "minecraft:bone"
+  },
+  "foundation": {
+    "item": "minecraft:bone"
+  }
+}

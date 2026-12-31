@@ -1,0 +1,14 @@
+{
+  "tier": 4,
+  "primary": "#6DEBE2",
+  "accent": "#2FA8A8",
+  "style": "barred",
+  "produces": {
+    "item": "minecraft:diamond"
+  },
+  "parents": [
+    "ergon:obsidian",
+    "ergon:glass"
+  ],
+  "chance": 0.2
+}

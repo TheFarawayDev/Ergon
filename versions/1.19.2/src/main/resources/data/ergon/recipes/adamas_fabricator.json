@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PGP",
+    "GXG",
+    "PCP"
+  ],
+  "key": {
+    "P": {
+      "item": "ergon:adamas_plate"
+    },
+    "G": {
+      "tag": "forge:glass/colorless"
+    },
+    "C": {
+      "item": "ergon:adamas_casing"
+    },
+    "X": {
+      "item": "ergon:chrysos_fabricator"
+    }
+  },
+  "result": {
+    "item": "ergon:adamas_fabricator",
+    "count": 1
+  }
+}

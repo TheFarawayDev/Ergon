@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TRT",
+    "PKP",
+    "TRT"
+  ],
+  "key": {
+    "T": {
+      "item": "minecraft:sugar"
+    },
+    "R": {
+      "tag": "forge:dusts/redstone"
+    },
+    "P": {
+      "item": "ergon:sideros_plate"
+    },
+    "K": {
+      "item": "ergon:sideros_crystal"
+    }
+  },
+  "result": {
+    "item": "ergon:speed_module",
+    "count": 2
+  }
+}

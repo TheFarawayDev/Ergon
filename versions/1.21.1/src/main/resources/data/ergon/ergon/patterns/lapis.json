@@ -1,0 +1,15 @@
+{
+  "tier": 3,
+  "primary": "#2A56B8",
+  "accent": "#D9B84C",
+  "style": "speckled",
+  "produces": {
+    "item": "minecraft:lapis_lazuli",
+    "count": 4
+  },
+  "parents": [
+    "ergon:copper",
+    "ergon:water"
+  ],
+  "chance": 0.3
+}

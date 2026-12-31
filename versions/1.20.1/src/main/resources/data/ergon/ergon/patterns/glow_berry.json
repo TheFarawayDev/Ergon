@@ -1,0 +1,15 @@
+{
+  "tier": 3,
+  "primary": "#F2A33A",
+  "accent": "#6FA83A",
+  "style": "speckled",
+  "produces": {
+    "item": "minecraft:glow_berries",
+    "count": 2
+  },
+  "parents": [
+    "ergon:moss",
+    "ergon:glowstone"
+  ],
+  "chance": 0.3
+}

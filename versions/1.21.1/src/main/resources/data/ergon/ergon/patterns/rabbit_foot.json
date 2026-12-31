@@ -1,0 +1,15 @@
+{
+  "tier": 3,
+  "primary": "#C9A06A",
+  "accent": "#8A6438",
+  "style": "plain",
+  "produces": {
+    "item": "minecraft:rabbit_foot"
+  },
+  "condense": 64,
+  "parents": [
+    "ergon:leather",
+    "ergon:gold"
+  ],
+  "chance": 0.3
+}

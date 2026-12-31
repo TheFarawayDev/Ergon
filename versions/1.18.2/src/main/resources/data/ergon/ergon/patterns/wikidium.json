@@ -1,0 +1,15 @@
+{
+  "tier": 5,
+  "primary": "#59B57D",
+  "accent": "#2A6643",
+  "style": "ringed",
+  "produces": {
+    "tag": "forge:ingots/wikidium"
+  },
+  "condense": 64,
+  "parents": [
+    "ergon:notarfbadium",
+    "ergon:diamond"
+  ],
+  "chance": 0.12
+}

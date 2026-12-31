@@ -1,0 +1,14 @@
+{
+  "tier": 4,
+  "primary": "#4A4D4C",
+  "accent": "#2B2D2D",
+  "style": "speckled",
+  "produces": {
+    "item": "ae2:sky_stone_block"
+  },
+  "parents": [
+    "ergon:obsidian",
+    "ergon:cobblestone"
+  ],
+  "chance": 0.2
+}

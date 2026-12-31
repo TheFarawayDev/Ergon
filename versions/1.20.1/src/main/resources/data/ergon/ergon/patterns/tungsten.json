@@ -1,0 +1,14 @@
+{
+  "tier": 4,
+  "primary": "#4C5250",
+  "accent": "#2E3332",
+  "style": "barred",
+  "produces": {
+    "tag": "forge:ingots/tungsten"
+  },
+  "parents": [
+    "ergon:iron",
+    "ergon:obsidian"
+  ],
+  "chance": 0.2
+}

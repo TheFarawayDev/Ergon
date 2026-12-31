@@ -1,0 +1,14 @@
+{
+  "tier": 4,
+  "primary": "#4FB84A",
+  "accent": "#256B2A",
+  "style": "barred",
+  "produces": {
+    "item": "minecraft:scute"
+  },
+  "parents": [
+    "ergon:kelp",
+    "ergon:emerald"
+  ],
+  "chance": 0.2
+}

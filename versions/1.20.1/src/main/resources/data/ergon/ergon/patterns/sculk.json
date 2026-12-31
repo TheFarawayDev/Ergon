@@ -1,0 +1,14 @@
+{
+  "tier": 4,
+  "primary": "#0C2F3A",
+  "accent": "#1FA3A8",
+  "style": "speckled",
+  "produces": {
+    "item": "minecraft:sculk"
+  },
+  "parents": [
+    "ergon:soul_sand",
+    "ergon:experience"
+  ],
+  "chance": 0.2
+}

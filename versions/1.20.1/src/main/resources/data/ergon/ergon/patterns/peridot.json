@@ -1,0 +1,14 @@
+{
+  "tier": 4,
+  "primary": "#9BCB4A",
+  "accent": "#5D8A22",
+  "style": "barred",
+  "produces": {
+    "tag": "forge:gems/peridot"
+  },
+  "parents": [
+    "ergon:slime",
+    "ergon:quartz"
+  ],
+  "chance": 0.2
+}

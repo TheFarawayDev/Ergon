@@ -1,0 +1,13 @@
+{
+  "tier": 1,
+  "primary": "#E3D8A8",
+  "accent": "#C6B67A",
+  "style": "barred",
+  "produces": {
+    "item": "minecraft:sand"
+  },
+  "ticks": 300,
+  "foundation": {
+    "item": "minecraft:sand"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "tier": 2,
+  "primary": "#2E2E2E",
+  "accent": "#151515",
+  "style": "speckled",
+  "produces": {
+    "item": "minecraft:coal"
+  },
+  "parents": [
+    "ergon:flint",
+    "ergon:wood"
+  ],
+  "chance": 0.4
+}

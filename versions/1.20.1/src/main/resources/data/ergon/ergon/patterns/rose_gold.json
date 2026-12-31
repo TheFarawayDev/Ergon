@@ -1,0 +1,14 @@
+{
+  "tier": 4,
+  "primary": "#F2A8A0",
+  "accent": "#C96F68",
+  "style": "ringed",
+  "produces": {
+    "tag": "forge:ingots/rose_gold"
+  },
+  "parents": [
+    "ergon:gold",
+    "ergon:copper"
+  ],
+  "chance": 0.2
+}

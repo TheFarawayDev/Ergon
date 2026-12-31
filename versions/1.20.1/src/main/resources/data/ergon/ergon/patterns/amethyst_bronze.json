@@ -1,0 +1,14 @@
+{
+  "tier": 3,
+  "primary": "#C58BB4",
+  "accent": "#86567A",
+  "style": "ringed",
+  "produces": {
+    "tag": "forge:ingots/amethyst_bronze"
+  },
+  "parents": [
+    "ergon:copper",
+    "ergon:amethyst"
+  ],
+  "chance": 0.3
+}

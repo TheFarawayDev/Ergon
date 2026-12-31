@@ -1,0 +1,28 @@
+{
+  "parent": "ergon:synthesis",
+  "display": {
+    "icon": {
+      "id": "ergon:core_condenser"
+    },
+    "title": {
+      "translate": "advancements.ergon.condenser.title"
+    },
+    "description": {
+      "translate": "advancements.ergon.condenser.description"
+    }
+  },
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ergon:core_condenser"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

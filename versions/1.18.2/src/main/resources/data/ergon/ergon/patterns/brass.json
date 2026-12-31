@@ -1,0 +1,20 @@
+{
+  "tier": 3,
+  "primary": "#E3B653",
+  "accent": "#A87A28",
+  "style": "ringed",
+  "produces": {
+    "tag": "forge:ingots/brass"
+  },
+  "parents": [
+    [
+      "ergon:zinc",
+      "ergon:copper"
+    ],
+    [
+      "ergon:gold",
+      "ergon:copper"
+    ]
+  ],
+  "chance": 0.3
+}

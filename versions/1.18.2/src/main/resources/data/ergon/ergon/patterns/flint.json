@@ -1,0 +1,12 @@
+{
+  "tier": 1,
+  "primary": "#4C4A4C",
+  "accent": "#2C2A2D",
+  "style": "plain",
+  "produces": {
+    "item": "minecraft:flint"
+  },
+  "foundation": {
+    "item": "minecraft:flint"
+  }
+}

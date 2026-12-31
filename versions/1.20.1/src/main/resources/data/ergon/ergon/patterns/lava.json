@@ -1,0 +1,15 @@
+{
+  "tier": 3,
+  "primary": "#E8641B",
+  "accent": "#FFD04A",
+  "style": "speckled",
+  "produces": {
+    "fluid": "minecraft:lava",
+    "amount": 1000
+  },
+  "parents": [
+    "ergon:coal",
+    "ergon:water"
+  ],
+  "chance": 0.3
+}

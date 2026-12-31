@@ -1,0 +1,14 @@
+{
+  "tier": 4,
+  "primary": "#3FD46A",
+  "accent": "#14843A",
+  "style": "barred",
+  "produces": {
+    "item": "minecraft:emerald"
+  },
+  "parents": [
+    "ergon:gold",
+    "ergon:lapis"
+  ],
+  "chance": 0.2
+}

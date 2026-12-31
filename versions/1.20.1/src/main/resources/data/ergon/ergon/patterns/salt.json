@@ -1,0 +1,14 @@
+{
+  "tier": 3,
+  "primary": "#F4F1F1",
+  "accent": "#D8C6C6",
+  "style": "speckled",
+  "produces": {
+    "tag": "forge:dusts/salt"
+  },
+  "parents": [
+    "ergon:water",
+    "ergon:glass"
+  ],
+  "chance": 0.3
+}

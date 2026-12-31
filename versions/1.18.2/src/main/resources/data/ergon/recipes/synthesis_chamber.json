@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PGP",
+    "KRK",
+    "PCP"
+  ],
+  "key": {
+    "P": {
+      "item": "ergon:chalkos_plate"
+    },
+    "G": {
+      "tag": "forge:glass/colorless"
+    },
+    "K": {
+      "item": "ergon:pelos_crystal"
+    },
+    "R": {
+      "tag": "forge:storage_blocks/redstone"
+    },
+    "C": {
+      "item": "ergon:chalkos_casing"
+    }
+  },
+  "result": {
+    "item": "ergon:synthesis_chamber",
+    "count": 1
+  }
+}

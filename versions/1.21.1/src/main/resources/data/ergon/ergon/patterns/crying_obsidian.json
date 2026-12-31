@@ -1,0 +1,14 @@
+{
+  "tier": 4,
+  "primary": "#2A1150",
+  "accent": "#8F3CF0",
+  "style": "speckled",
+  "produces": {
+    "item": "minecraft:crying_obsidian"
+  },
+  "parents": [
+    "ergon:obsidian",
+    "ergon:glowstone"
+  ],
+  "chance": 0.2
+}

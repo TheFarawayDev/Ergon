@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PWP",
+    "WXW",
+    "PCP"
+  ],
+  "key": {
+    "P": {
+      "item": "ergon:sideros_plate"
+    },
+    "W": {
+      "tag": "forge:ingots/copper"
+    },
+    "C": {
+      "item": "ergon:sideros_casing"
+    },
+    "X": {
+      "item": "ergon:chalkos_dynamo"
+    }
+  },
+  "result": {
+    "item": "ergon:sideros_dynamo",
+    "count": 1
+  }
+}

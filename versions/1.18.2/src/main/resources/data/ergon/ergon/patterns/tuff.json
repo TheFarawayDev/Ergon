@@ -1,0 +1,14 @@
+{
+  "tier": 2,
+  "primary": "#6F7168",
+  "accent": "#4D4F47",
+  "style": "speckled",
+  "produces": {
+    "item": "minecraft:tuff"
+  },
+  "parents": [
+    "ergon:deepslate",
+    "ergon:cobblestone"
+  ],
+  "chance": 0.4
+}

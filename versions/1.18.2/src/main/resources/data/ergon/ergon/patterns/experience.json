@@ -1,0 +1,15 @@
+{
+  "tier": 4,
+  "primary": "#B8E34A",
+  "accent": "#5E9A1C",
+  "style": "speckled",
+  "produces": {
+    "item": "minecraft:experience_bottle"
+  },
+  "condense": 64,
+  "parents": [
+    "ergon:emerald",
+    "ergon:lapis"
+  ],
+  "chance": 0.2
+}

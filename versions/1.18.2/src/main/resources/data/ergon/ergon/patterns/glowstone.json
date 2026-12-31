@@ -1,0 +1,15 @@
+{
+  "tier": 3,
+  "primary": "#FBD770",
+  "accent": "#B5813C",
+  "style": "speckled",
+  "produces": {
+    "item": "minecraft:glowstone_dust",
+    "count": 4
+  },
+  "parents": [
+    "ergon:redstone",
+    "ergon:gold"
+  ],
+  "chance": 0.3
+}

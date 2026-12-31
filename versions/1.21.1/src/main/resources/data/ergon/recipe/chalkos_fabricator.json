@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PGP",
+    "GXG",
+    "PCP"
+  ],
+  "key": {
+    "P": {
+      "item": "ergon:chalkos_plate"
+    },
+    "G": {
+      "tag": "c:glass_blocks/colorless"
+    },
+    "C": {
+      "item": "ergon:chalkos_casing"
+    },
+    "X": {
+      "item": "ergon:pelos_fabricator"
+    }
+  },
+  "result": {
+    "id": "ergon:chalkos_fabricator",
+    "count": 1
+  }
+}

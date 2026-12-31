@@ -1,0 +1,12 @@
+{
+  "tier": 1,
+  "primary": "#DDBB57",
+  "accent": "#A78430",
+  "style": "ringed",
+  "produces": {
+    "item": "minecraft:wheat"
+  },
+  "foundation": {
+    "item": "minecraft:wheat"
+  }
+}

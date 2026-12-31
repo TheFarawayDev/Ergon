@@ -1,0 +1,23 @@
+{
+  "parent": "ergon:item/core_plain",
+  "overrides": [
+    {
+      "predicate": {
+        "ergon:style": 0.25
+      },
+      "model": "ergon:item/core_barred"
+    },
+    {
+      "predicate": {
+        "ergon:style": 0.5
+      },
+      "model": "ergon:item/core_speckled"
+    },
+    {
+      "predicate": {
+        "ergon:style": 0.75
+      },
+      "model": "ergon:item/core_ringed"
+    }
+  ]
+}

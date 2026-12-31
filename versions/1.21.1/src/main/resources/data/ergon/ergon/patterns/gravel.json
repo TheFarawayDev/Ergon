@@ -1,0 +1,14 @@
+{
+  "tier": 2,
+  "primary": "#8C8583",
+  "accent": "#655F5E",
+  "style": "speckled",
+  "produces": {
+    "item": "minecraft:gravel"
+  },
+  "parents": [
+    "ergon:cobblestone",
+    "ergon:flint"
+  ],
+  "chance": 0.4
+}

@@ -1,0 +1,14 @@
+{
+  "tier": 3,
+  "primary": "#A8E8FF",
+  "accent": "#5FB4E8",
+  "style": "speckled",
+  "produces": {
+    "item": "ae2:charged_certus_quartz_crystal"
+  },
+  "parents": [
+    "ergon:certus",
+    "ergon:redstone"
+  ],
+  "chance": 0.3
+}

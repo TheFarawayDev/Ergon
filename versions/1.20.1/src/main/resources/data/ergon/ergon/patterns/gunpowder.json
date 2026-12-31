@@ -1,0 +1,14 @@
+{
+  "tier": 2,
+  "primary": "#7A7A7A",
+  "accent": "#444444",
+  "style": "speckled",
+  "produces": {
+    "item": "minecraft:gunpowder"
+  },
+  "parents": [
+    "ergon:coal",
+    "ergon:bone"
+  ],
+  "chance": 0.4
+}

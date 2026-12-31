@@ -1,0 +1,14 @@
+{
+  "tier": 3,
+  "primary": "#3FD9B8",
+  "accent": "#17695C",
+  "style": "ringed",
+  "produces": {
+    "item": "minecraft:glow_ink_sac"
+  },
+  "parents": [
+    "ergon:ink",
+    "ergon:glowstone"
+  ],
+  "chance": 0.3
+}

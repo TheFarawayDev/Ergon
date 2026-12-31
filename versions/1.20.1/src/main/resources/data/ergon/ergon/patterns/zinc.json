@@ -1,0 +1,14 @@
+{
+  "tier": 2,
+  "primary": "#BFCBB6",
+  "accent": "#8A9C84",
+  "style": "barred",
+  "produces": {
+    "tag": "forge:ingots/zinc"
+  },
+  "parents": [
+    "ergon:clay",
+    "ergon:gravel"
+  ],
+  "chance": 0.4
+}

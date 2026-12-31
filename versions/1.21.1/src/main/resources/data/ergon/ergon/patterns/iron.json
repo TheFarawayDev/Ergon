@@ -1,0 +1,14 @@
+{
+  "tier": 3,
+  "primary": "#D8D8D8",
+  "accent": "#A98A78",
+  "style": "barred",
+  "produces": {
+    "item": "minecraft:iron_ingot"
+  },
+  "parents": [
+    "ergon:copper",
+    "ergon:coal"
+  ],
+  "chance": 0.3
+}

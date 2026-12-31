@@ -1,0 +1,14 @@
+{
+  "tier": 4,
+  "primary": "#D8D2C4",
+  "accent": "#A0502E",
+  "style": "speckled",
+  "produces": {
+    "tag": "c:dusts/lithium"
+  },
+  "parents": [
+    "ergon:salt",
+    "ergon:redstone"
+  ],
+  "chance": 0.2
+}

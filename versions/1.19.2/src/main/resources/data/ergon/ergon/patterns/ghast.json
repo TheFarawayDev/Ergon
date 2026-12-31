@@ -1,0 +1,14 @@
+{
+  "tier": 4,
+  "primary": "#F3F3F3",
+  "accent": "#B9BFC4",
+  "style": "speckled",
+  "produces": {
+    "item": "minecraft:ghast_tear"
+  },
+  "parents": [
+    "ergon:soul_sand",
+    "ergon:quartz"
+  ],
+  "chance": 0.2
+}

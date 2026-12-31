@@ -1,0 +1,14 @@
+{
+  "tier": 4,
+  "primary": "#B9BECB",
+  "accent": "#8086A0",
+  "style": "barred",
+  "produces": {
+    "tag": "c:ingots/titanium"
+  },
+  "parents": [
+    "ergon:iron",
+    "ergon:quartz"
+  ],
+  "chance": 0.2
+}

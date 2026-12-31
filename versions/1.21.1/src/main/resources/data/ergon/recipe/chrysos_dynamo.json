@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PWP",
+    "WXW",
+    "PCP"
+  ],
+  "key": {
+    "P": {
+      "item": "ergon:chrysos_plate"
+    },
+    "W": {
+      "tag": "c:ingots/copper"
+    },
+    "C": {
+      "item": "ergon:chrysos_casing"
+    },
+    "X": {
+      "item": "ergon:sideros_dynamo"
+    }
+  },
+  "result": {
+    "id": "ergon:chrysos_dynamo",
+    "count": 1
+  }
+}

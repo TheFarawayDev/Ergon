@@ -1,0 +1,15 @@
+{
+  "tier": 3,
+  "primary": "#F2ECE5",
+  "accent": "#CDB9A8",
+  "style": "barred",
+  "produces": {
+    "item": "minecraft:quartz",
+    "count": 2
+  },
+  "parents": [
+    "ergon:netherrack",
+    "ergon:glass"
+  ],
+  "chance": 0.3
+}

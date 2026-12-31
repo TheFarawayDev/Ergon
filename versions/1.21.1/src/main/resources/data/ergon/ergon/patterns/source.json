@@ -1,0 +1,14 @@
+{
+  "tier": 3,
+  "primary": "#B24FE0",
+  "accent": "#6B25A0",
+  "style": "speckled",
+  "produces": {
+    "tag": "c:gems/source"
+  },
+  "parents": [
+    "ergon:amethyst",
+    "ergon:lapis"
+  ],
+  "chance": 0.3
+}

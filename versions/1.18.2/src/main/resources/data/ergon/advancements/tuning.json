@@ -1,0 +1,28 @@
+{
+  "parent": "ergon:adamas",
+  "display": {
+    "icon": {
+      "item": "ergon:tuning_module"
+    },
+    "title": {
+      "translate": "advancements.ergon.tuning.title"
+    },
+    "description": {
+      "translate": "advancements.ergon.tuning.description"
+    }
+  },
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ergon:tuning_module"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

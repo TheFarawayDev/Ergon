@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " M ",
+    "MCM",
+    " M "
+  ],
+  "key": {
+    "M": {
+      "tag": "c:ingots/iron"
+    },
+    "C": {
+      "item": "ergon:chalkos_crystal"
+    }
+  },
+  "result": {
+    "id": "ergon:sideros_plate",
+    "count": 2
+  }
+}

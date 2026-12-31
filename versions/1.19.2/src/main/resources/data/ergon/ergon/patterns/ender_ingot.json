@@ -1,0 +1,14 @@
+{
+  "tier": 4,
+  "primary": "#2F8F7C",
+  "accent": "#0F4A40",
+  "style": "barred",
+  "produces": {
+    "item": "extendedcrafting:ender_ingot"
+  },
+  "parents": [
+    "ergon:iron",
+    "ergon:ender"
+  ],
+  "chance": 0.2
+}

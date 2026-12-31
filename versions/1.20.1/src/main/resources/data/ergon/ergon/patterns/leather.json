@@ -1,0 +1,14 @@
+{
+  "tier": 2,
+  "primary": "#B4622F",
+  "accent": "#7C3E1B",
+  "style": "ringed",
+  "produces": {
+    "item": "minecraft:leather"
+  },
+  "parents": [
+    "ergon:wheat",
+    "ergon:bone"
+  ],
+  "chance": 0.4
+}

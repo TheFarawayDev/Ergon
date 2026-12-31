@@ -1,0 +1,14 @@
+{
+  "tier": 5,
+  "primary": "#39D3E0",
+  "accent": "#14798A",
+  "style": "barred",
+  "produces": {
+    "item": "powah:crystal_niotic"
+  },
+  "parents": [
+    "ergon:diamond",
+    "ergon:blaze"
+  ],
+  "chance": 0.12
+}

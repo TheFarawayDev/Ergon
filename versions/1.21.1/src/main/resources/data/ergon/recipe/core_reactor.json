@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PRP",
+    "GKG",
+    "PCP"
+  ],
+  "key": {
+    "P": {
+      "item": "ergon:sideros_plate"
+    },
+    "R": {
+      "tag": "c:storage_blocks/redstone"
+    },
+    "G": {
+      "tag": "c:glass_blocks/colorless"
+    },
+    "K": {
+      "item": "ergon:sideros_crystal"
+    },
+    "C": {
+      "item": "ergon:sideros_casing"
+    }
+  },
+  "result": {
+    "id": "ergon:core_reactor",
+    "count": 1
+  }
+}

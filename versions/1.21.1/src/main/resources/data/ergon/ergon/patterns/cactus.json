@@ -1,0 +1,15 @@
+{
+  "tier": 2,
+  "primary": "#5C8A31",
+  "accent": "#2F5418",
+  "style": "barred",
+  "produces": {
+    "item": "minecraft:cactus",
+    "count": 2
+  },
+  "parents": [
+    "ergon:sand",
+    "ergon:wood"
+  ],
+  "chance": 0.4
+}

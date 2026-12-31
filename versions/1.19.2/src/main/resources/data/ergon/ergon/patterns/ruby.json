@@ -1,0 +1,14 @@
+{
+  "tier": 4,
+  "primary": "#E0314B",
+  "accent": "#8F1230",
+  "style": "barred",
+  "produces": {
+    "tag": "forge:gems/ruby"
+  },
+  "parents": [
+    "ergon:redstone",
+    "ergon:quartz"
+  ],
+  "chance": 0.2
+}

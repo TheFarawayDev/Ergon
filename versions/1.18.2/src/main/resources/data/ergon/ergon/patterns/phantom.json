@@ -1,0 +1,15 @@
+{
+  "tier": 3,
+  "primary": "#D8D3BE",
+  "accent": "#9C977F",
+  "style": "barred",
+  "produces": {
+    "item": "minecraft:phantom_membrane"
+  },
+  "condense": 128,
+  "parents": [
+    "ergon:leather",
+    "ergon:lapis"
+  ],
+  "chance": 0.3
+}

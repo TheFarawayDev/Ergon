@@ -1,0 +1,15 @@
+{
+  "tier": 2,
+  "primary": "#A5D67B",
+  "accent": "#6DA04B",
+  "style": "barred",
+  "produces": {
+    "item": "minecraft:sugar_cane",
+    "count": 2
+  },
+  "parents": [
+    "ergon:water",
+    "ergon:sand"
+  ],
+  "chance": 0.4
+}

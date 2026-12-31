@@ -1,0 +1,14 @@
+{
+  "tier": 3,
+  "primary": "#DCE9F2",
+  "accent": "#9FB6C8",
+  "style": "ringed",
+  "produces": {
+    "tag": "forge:ingots/silver"
+  },
+  "parents": [
+    "ergon:iron",
+    "ergon:glass"
+  ],
+  "chance": 0.3
+}

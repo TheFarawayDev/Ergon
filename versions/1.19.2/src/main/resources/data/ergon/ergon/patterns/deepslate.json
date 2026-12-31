@@ -1,0 +1,12 @@
+{
+  "tier": 1,
+  "primary": "#56565C",
+  "accent": "#35353A",
+  "style": "barred",
+  "produces": {
+    "item": "minecraft:cobbled_deepslate"
+  },
+  "foundation": {
+    "item": "minecraft:cobbled_deepslate"
+  }
+}

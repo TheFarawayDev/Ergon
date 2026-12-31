@@ -1,0 +1,13 @@
+{
+  "tier": 1,
+  "primary": "#9A9A9A",
+  "accent": "#6B6B6B",
+  "style": "speckled",
+  "produces": {
+    "item": "minecraft:cobblestone"
+  },
+  "ticks": 300,
+  "foundation": {
+    "item": "minecraft:cobblestone"
+  }
+}

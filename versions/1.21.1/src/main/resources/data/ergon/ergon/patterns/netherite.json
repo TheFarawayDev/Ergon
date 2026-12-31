@@ -1,0 +1,16 @@
+{
+  "tier": 5,
+  "primary": "#4D4648",
+  "accent": "#2C2629",
+  "style": "barred",
+  "produces": {
+    "item": "minecraft:netherite_scrap"
+  },
+  "ticks": 6000,
+  "condense": 16,
+  "parents": [
+    "ergon:diamond",
+    "ergon:netherrack"
+  ],
+  "chance": 0.12
+}

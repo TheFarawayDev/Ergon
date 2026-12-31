@@ -1,0 +1,14 @@
+{
+  "tier": 3,
+  "primary": "#2F2A33",
+  "accent": "#18151B",
+  "style": "speckled",
+  "produces": {
+    "item": "thermal:bitumen"
+  },
+  "parents": [
+    "ergon:coal",
+    "ergon:sand"
+  ],
+  "chance": 0.3
+}

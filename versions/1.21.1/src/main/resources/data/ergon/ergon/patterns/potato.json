@@ -1,0 +1,15 @@
+{
+  "tier": 2,
+  "primary": "#D9B25A",
+  "accent": "#9A7630",
+  "style": "speckled",
+  "produces": {
+    "item": "minecraft:potato",
+    "count": 2
+  },
+  "parents": [
+    "ergon:wheat",
+    "ergon:clay"
+  ],
+  "chance": 0.4
+}

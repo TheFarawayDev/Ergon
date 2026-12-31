@@ -1,0 +1,15 @@
+{
+  "tier": 2,
+  "primary": "#8F6E5C",
+  "accent": "#66493B",
+  "style": "barred",
+  "produces": {
+    "item": "minecraft:pointed_dripstone",
+    "count": 2
+  },
+  "parents": [
+    "ergon:water",
+    "ergon:cobblestone"
+  ],
+  "chance": 0.4
+}

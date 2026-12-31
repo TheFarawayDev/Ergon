@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "I I",
+    " P ",
+    " P "
+  ],
+  "key": {
+    "I": {
+      "tag": "c:ingots/iron"
+    },
+    "P": {
+      "item": "ergon:pelos_plate"
+    }
+  },
+  "result": {
+    "id": "ergon:wrench",
+    "count": 1
+  }
+}

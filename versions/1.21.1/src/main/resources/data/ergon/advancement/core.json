@@ -1,0 +1,28 @@
+{
+  "parent": "ergon:root",
+  "display": {
+    "icon": {
+      "id": "ergon:core"
+    },
+    "title": {
+      "translate": "advancements.ergon.core.title"
+    },
+    "description": {
+      "translate": "advancements.ergon.core.description"
+    }
+  },
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ergon:core"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

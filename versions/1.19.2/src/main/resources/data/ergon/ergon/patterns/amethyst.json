@@ -1,0 +1,15 @@
+{
+  "tier": 3,
+  "primary": "#A678F1",
+  "accent": "#6F4FAB",
+  "style": "barred",
+  "produces": {
+    "item": "minecraft:amethyst_shard",
+    "count": 2
+  },
+  "parents": [
+    "ergon:glass",
+    "ergon:lapis"
+  ],
+  "chance": 0.3
+}

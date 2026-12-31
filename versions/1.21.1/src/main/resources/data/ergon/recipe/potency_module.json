@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "TRT",
+    "PKP",
+    "TRT"
+  ],
+  "key": {
+    "T": {
+      "item": "minecraft:blaze_powder"
+    },
+    "R": {
+      "tag": "c:dusts/redstone"
+    },
+    "P": {
+      "item": "ergon:sideros_plate"
+    },
+    "K": {
+      "item": "ergon:sideros_crystal"
+    }
+  },
+  "result": {
+    "id": "ergon:potency_module",
+    "count": 2
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "tier": 2,
+  "primary": "#F0E6F4",
+  "accent": "#BCACC9",
+  "style": "speckled",
+  "produces": {
+    "item": "cuboidmod:cellulose"
+  },
+  "parents": [
+    "ergon:wood",
+    "ergon:water"
+  ],
+  "chance": 0.4
+}

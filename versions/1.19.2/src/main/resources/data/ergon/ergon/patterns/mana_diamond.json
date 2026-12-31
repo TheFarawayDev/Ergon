@@ -1,0 +1,14 @@
+{
+  "tier": 4,
+  "primary": "#6BE0F5",
+  "accent": "#2E8FD0",
+  "style": "barred",
+  "produces": {
+    "item": "botania:mana_diamond"
+  },
+  "parents": [
+    "ergon:diamond",
+    "ergon:lapis"
+  ],
+  "chance": 0.2
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PP",
+    "PP"
+  ],
+  "key": {
+    "P": {
+      "item": "ergon:chrysos_plate"
+    }
+  },
+  "result": {
+    "id": "ergon:chrysos_casing",
+    "count": 1
+  }
+}

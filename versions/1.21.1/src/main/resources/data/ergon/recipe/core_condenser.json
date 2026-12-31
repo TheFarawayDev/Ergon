@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PTP",
+    "GKG",
+    "PCP"
+  ],
+  "key": {
+    "P": {
+      "item": "ergon:sideros_plate"
+    },
+    "T": {
+      "item": "minecraft:piston"
+    },
+    "G": {
+      "tag": "c:glass_blocks/colorless"
+    },
+    "K": {
+      "item": "ergon:chalkos_crystal"
+    },
+    "C": {
+      "item": "ergon:sideros_casing"
+    }
+  },
+  "result": {
+    "id": "ergon:core_condenser",
+    "count": 1
+  }
+}

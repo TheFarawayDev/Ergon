@@ -1,0 +1,14 @@
+{
+  "tier": 3,
+  "primary": "#6D7178",
+  "accent": "#42454B",
+  "style": "barred",
+  "produces": {
+    "tag": "c:ingots/steel"
+  },
+  "parents": [
+    "ergon:iron",
+    "ergon:coal"
+  ],
+  "chance": 0.3
+}

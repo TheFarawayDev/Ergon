@@ -1,0 +1,28 @@
+{
+  "parent": "ergon:crystal",
+  "display": {
+    "icon": {
+      "id": "ergon:compactor"
+    },
+    "title": {
+      "translate": "advancements.ergon.compactor.title"
+    },
+    "description": {
+      "translate": "advancements.ergon.compactor.description"
+    }
+  },
+  "criteria": {
+    "has": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "ergon:compactor"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

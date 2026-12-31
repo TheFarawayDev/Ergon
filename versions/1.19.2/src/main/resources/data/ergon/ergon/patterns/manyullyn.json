@@ -1,0 +1,21 @@
+{
+  "tier": 5,
+  "primary": "#9A5FD0",
+  "accent": "#5A2F8C",
+  "style": "barred",
+  "produces": {
+    "tag": "forge:ingots/manyullyn"
+  },
+  "ticks": 4800,
+  "parents": [
+    [
+      "ergon:cobalt",
+      "ergon:netherite"
+    ],
+    [
+      "ergon:diamond",
+      "ergon:netherite"
+    ]
+  ],
+  "chance": 0.12
+}

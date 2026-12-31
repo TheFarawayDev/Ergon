@@ -1,0 +1,15 @@
+{
+  "tier": 3,
+  "primary": "#DCEFE4",
+  "accent": "#8CC7B6",
+  "style": "speckled",
+  "produces": {
+    "item": "minecraft:prismarine_crystals",
+    "count": 2
+  },
+  "parents": [
+    "ergon:prismarine",
+    "ergon:glowstone"
+  ],
+  "chance": 0.3
+}

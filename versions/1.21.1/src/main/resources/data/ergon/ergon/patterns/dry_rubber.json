@@ -1,0 +1,14 @@
+{
+  "tier": 3,
+  "primary": "#3B3734",
+  "accent": "#1F1C1B",
+  "style": "plain",
+  "produces": {
+    "item": "industrialforegoing:dryrubber"
+  },
+  "parents": [
+    "ergon:wood",
+    "ergon:slime"
+  ],
+  "chance": 0.3
+}

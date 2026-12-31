@@ -1,0 +1,13 @@
+{
+  "tier": 1,
+  "primary": "#B4624A",
+  "accent": "#7E3E2E",
+  "style": "barred",
+  "produces": {
+    "item": "minecraft:brick",
+    "count": 2
+  },
+  "foundation": {
+    "item": "minecraft:brick"
+  }
+}

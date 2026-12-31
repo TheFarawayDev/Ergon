@@ -1,0 +1,19 @@
+{
+  "tier": 3,
+  "primary": "#DEE3E8",
+  "accent": "#B3BAC4",
+  "style": "plain",
+  "produces": [
+    {
+      "tag": "c:ingots/aluminum"
+    },
+    {
+      "tag": "c:ingots/aluminium"
+    }
+  ],
+  "parents": [
+    "ergon:iron",
+    "ergon:sand"
+  ],
+  "chance": 0.3
+}

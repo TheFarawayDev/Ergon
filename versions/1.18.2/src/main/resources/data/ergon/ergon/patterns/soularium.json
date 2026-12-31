@@ -1,0 +1,14 @@
+{
+  "tier": 4,
+  "primary": "#6A4A2F",
+  "accent": "#3C2817",
+  "style": "barred",
+  "produces": {
+    "tag": "forge:ingots/soularium"
+  },
+  "parents": [
+    "ergon:soul_sand",
+    "ergon:gold"
+  ],
+  "chance": 0.2
+}

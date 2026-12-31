@@ -1,0 +1,66 @@
+name: Build and release
+
+# Every push and pull request is built for all Minecraft versions.
+# When a push to main carries a mod_version (gradle.properties) that has no release yet,
+# that version is released with its jars attached and its notes taken from CHANGELOG.md.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: |
+            17
+            21
+      - uses: gradle/actions/setup-gradle@v6
+      - run: ./gradlew build --console=plain
+      - uses: actions/upload-artifact@v7
+        with:
+          name: ergon-jars
+          path: dist/*.jar
+          if-no-files-found: error
+
+  release:
+    needs: build
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          name: ergon-jars
+          path: dist
+      - name: Release this version if it is new
+        run: |
+          version=$(tr -d '\r' < gradle.properties | sed -n 's/^mod_version=//p')
+          if gh release view "v$version" > /dev/null 2>&1; then
+            echo "v$version is already released. Raise mod_version in gradle.properties to release again."
+            exit 0
+          fi
+          count=$(ls dist/*-"$version".jar | wc -l)
+          if [ "$count" -ne 4 ]; then echo "Expected 4 jars, found $count"; exit 1; fi
+
+          tr -d '\r' < CHANGELOG.md | awk -v v="## $version" '$0 == v {on = 1; next} /^## / {on = 0} on' > notes.md
+          options=(--title "Ergon $version" --target "$GITHUB_SHA")
+          if grep -q '[^[:space:]]' notes.md; then options+=(--notes-file notes.md); else options+=(--generate-notes); fi
+          case "$version" in *-*) options+=(--prerelease) ;; esac
+          gh release create "v$version" dist/*-"$version".jar "${options[@]}"

@@ -1,0 +1,16 @@
+{
+  "tier": 5,
+  "primary": "#9A6D9A",
+  "accent": "#E4E0B8",
+  "style": "ringed",
+  "produces": {
+    "item": "minecraft:shulker_shell"
+  },
+  "ticks": 4800,
+  "condense": 16,
+  "parents": [
+    "ergon:chorus",
+    "ergon:ender"
+  ],
+  "chance": 0.12
+}

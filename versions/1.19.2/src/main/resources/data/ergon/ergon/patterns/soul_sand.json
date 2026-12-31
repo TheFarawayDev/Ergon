@@ -1,0 +1,14 @@
+{
+  "tier": 3,
+  "primary": "#5B4538",
+  "accent": "#3A2A21",
+  "style": "speckled",
+  "produces": {
+    "item": "minecraft:soul_sand"
+  },
+  "parents": [
+    "ergon:netherrack",
+    "ergon:sand"
+  ],
+  "chance": 0.3
+}

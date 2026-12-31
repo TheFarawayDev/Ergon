@@ -1,0 +1,21 @@
+{
+  "tier": 5,
+  "primary": "#56C72E",
+  "accent": "#2C7A14",
+  "style": "ringed",
+  "produces": {
+    "tag": "c:ingots/terrasteel"
+  },
+  "ticks": 6000,
+  "parents": [
+    [
+      "ergon:manasteel",
+      "ergon:diamond"
+    ],
+    [
+      "ergon:iron",
+      "ergon:emerald"
+    ]
+  ],
+  "chance": 0.12
+}

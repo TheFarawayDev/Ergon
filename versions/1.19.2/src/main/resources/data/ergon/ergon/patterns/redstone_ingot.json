@@ -1,0 +1,14 @@
+{
+  "tier": 4,
+  "primary": "#D42A1A",
+  "accent": "#7A0F08",
+  "style": "barred",
+  "produces": {
+    "item": "extendedcrafting:redstone_ingot"
+  },
+  "parents": [
+    "ergon:iron",
+    "ergon:redstone"
+  ],
+  "chance": 0.2
+}

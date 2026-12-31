@@ -1,0 +1,15 @@
+{
+  "tier": 4,
+  "primary": "#D8C7B8",
+  "accent": "#9A6F5C",
+  "style": "ringed",
+  "produces": {
+    "item": "minecraft:nautilus_shell"
+  },
+  "condense": 32,
+  "parents": [
+    "ergon:sea_crystal",
+    "ergon:bone"
+  ],
+  "chance": 0.2
+}

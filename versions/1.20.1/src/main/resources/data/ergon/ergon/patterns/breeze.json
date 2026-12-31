@@ -1,0 +1,14 @@
+{
+  "tier": 4,
+  "primary": "#B9C4EE",
+  "accent": "#7C86C9",
+  "style": "barred",
+  "produces": {
+    "item": "minecraft:breeze_rod"
+  },
+  "parents": [
+    "ergon:glowstone",
+    "ergon:snow"
+  ],
+  "chance": 0.2
+}

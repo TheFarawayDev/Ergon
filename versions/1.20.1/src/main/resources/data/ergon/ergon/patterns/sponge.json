@@ -1,0 +1,15 @@
+{
+  "tier": 3,
+  "primary": "#D6CF4A",
+  "accent": "#99922A",
+  "style": "speckled",
+  "produces": {
+    "item": "minecraft:sponge"
+  },
+  "condense": 64,
+  "parents": [
+    "ergon:prismarine",
+    "ergon:slime"
+  ],
+  "chance": 0.3
+}

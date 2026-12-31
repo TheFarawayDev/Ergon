@@ -1,0 +1,14 @@
+{
+  "tier": 4,
+  "primary": "#7DB4B6",
+  "accent": "#3F7276",
+  "style": "ringed",
+  "produces": {
+    "tag": "forge:ingots/kudbebedda"
+  },
+  "parents": [
+    "ergon:notsogudium",
+    "ergon:redstone"
+  ],
+  "chance": 0.2
+}

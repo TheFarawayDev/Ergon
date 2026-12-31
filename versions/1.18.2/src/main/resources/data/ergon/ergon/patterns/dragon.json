@@ -1,0 +1,14 @@
+{
+  "tier": 5,
+  "primary": "#1C171F",
+  "accent": "#D65BE0",
+  "style": "speckled",
+  "produces": {
+    "item": "minecraft:dragon_breath"
+  },
+  "parents": [
+    "ergon:end_stone",
+    "ergon:obsidian"
+  ],
+  "chance": 0.12
+}

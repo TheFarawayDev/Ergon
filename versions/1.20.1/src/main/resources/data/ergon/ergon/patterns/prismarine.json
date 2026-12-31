@@ -1,0 +1,15 @@
+{
+  "tier": 3,
+  "primary": "#6FB7A4",
+  "accent": "#3C7E74",
+  "style": "barred",
+  "produces": {
+    "item": "minecraft:prismarine_shard",
+    "count": 2
+  },
+  "parents": [
+    "ergon:water",
+    "ergon:lapis"
+  ],
+  "chance": 0.3
+}

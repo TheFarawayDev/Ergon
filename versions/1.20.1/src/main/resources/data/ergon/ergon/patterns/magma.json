@@ -1,0 +1,14 @@
+{
+  "tier": 3,
+  "primary": "#D9832A",
+  "accent": "#8DB13C",
+  "style": "speckled",
+  "produces": {
+    "item": "minecraft:magma_cream"
+  },
+  "parents": [
+    "ergon:slime",
+    "ergon:lava"
+  ],
+  "chance": 0.3
+}

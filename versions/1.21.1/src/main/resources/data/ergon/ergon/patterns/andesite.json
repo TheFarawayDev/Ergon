@@ -1,0 +1,12 @@
+{
+  "tier": 1,
+  "primary": "#8D9190",
+  "accent": "#6A6E6D",
+  "style": "speckled",
+  "produces": {
+    "item": "minecraft:andesite"
+  },
+  "foundation": {
+    "item": "minecraft:andesite"
+  }
+}

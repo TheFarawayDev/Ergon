@@ -1,0 +1,14 @@
+{
+  "tier": 4,
+  "primary": "#1F6E60",
+  "accent": "#0B3A35",
+  "style": "ringed",
+  "produces": {
+    "item": "minecraft:ender_pearl"
+  },
+  "parents": [
+    "ergon:obsidian",
+    "ergon:redstone"
+  ],
+  "chance": 0.2
+}

@@ -1,0 +1,15 @@
+{
+  "tier": 2,
+  "primary": "#F28A1E",
+  "accent": "#4F9A2F",
+  "style": "barred",
+  "produces": {
+    "item": "minecraft:carrot",
+    "count": 2
+  },
+  "parents": [
+    "ergon:wheat",
+    "ergon:sand"
+  ],
+  "chance": 0.4
+}

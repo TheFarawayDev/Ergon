@@ -1,0 +1,20 @@
+{
+  "tier": 4,
+  "primary": "#F3E27A",
+  "accent": "#C2A83E",
+  "style": "ringed",
+  "produces": {
+    "tag": "c:ingots/electrum"
+  },
+  "parents": [
+    [
+      "ergon:gold",
+      "ergon:silver"
+    ],
+    [
+      "ergon:gold",
+      "ergon:iron"
+    ]
+  ],
+  "chance": 0.2
+}

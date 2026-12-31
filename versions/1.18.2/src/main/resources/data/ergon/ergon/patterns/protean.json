@@ -1,0 +1,11 @@
+{
+  "tier": 4,
+  "primary": "#8FE3D0",
+  "accent": "#B79CF0",
+  "style": "ringed",
+  "parents": [
+    "ergon:ender",
+    "ergon:amethyst"
+  ],
+  "chance": 0.2
+}

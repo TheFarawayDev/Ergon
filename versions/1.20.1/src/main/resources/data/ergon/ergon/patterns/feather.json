@@ -1,0 +1,15 @@
+{
+  "tier": 2,
+  "primary": "#FFFFFF",
+  "accent": "#EDEDED",
+  "style": "plain",
+  "produces": {
+    "item": "minecraft:feather",
+    "count": 2
+  },
+  "parents": [
+    "ergon:bone",
+    "ergon:string"
+  ],
+  "chance": 0.4
+}

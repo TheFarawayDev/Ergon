@@ -1,0 +1,14 @@
+{
+  "tier": 3,
+  "primary": "#C9EDE0",
+  "accent": "#7FC7B2",
+  "style": "barred",
+  "produces": {
+    "tag": "c:gems/fluorite"
+  },
+  "parents": [
+    "ergon:quartz",
+    "ergon:water"
+  ],
+  "chance": 0.3
+}

@@ -1,0 +1,14 @@
+{
+  "tier": 5,
+  "primary": "#A8E03A",
+  "accent": "#5A8A14",
+  "style": "barred",
+  "produces": {
+    "item": "powah:crystal_spirited"
+  },
+  "parents": [
+    "ergon:emerald",
+    "ergon:blaze"
+  ],
+  "chance": 0.12
+}

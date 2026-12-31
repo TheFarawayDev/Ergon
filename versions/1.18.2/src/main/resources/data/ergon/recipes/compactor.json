@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PTP",
+    "TCT",
+    "PTP"
+  ],
+  "key": {
+    "P": {
+      "item": "ergon:chalkos_plate"
+    },
+    "T": {
+      "item": "minecraft:piston"
+    },
+    "C": {
+      "item": "ergon:chalkos_casing"
+    }
+  },
+  "result": {
+    "item": "ergon:compactor",
+    "count": 1
+  }
+}

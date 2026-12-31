@@ -1,0 +1,14 @@
+{
+  "tier": 4,
+  "primary": "#45414D",
+  "accent": "#26232C",
+  "style": "barred",
+  "produces": {
+    "tag": "forge:ingots/dark_steel"
+  },
+  "parents": [
+    "ergon:iron",
+    "ergon:obsidian"
+  ],
+  "chance": 0.2
+}

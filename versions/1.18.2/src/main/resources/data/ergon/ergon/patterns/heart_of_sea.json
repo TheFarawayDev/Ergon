@@ -1,0 +1,15 @@
+{
+  "tier": 5,
+  "primary": "#1F6FB0",
+  "accent": "#7FD8E8",
+  "style": "ringed",
+  "produces": {
+    "item": "minecraft:heart_of_the_sea"
+  },
+  "condense": 8,
+  "parents": [
+    "ergon:nautilus",
+    "ergon:ender"
+  ],
+  "chance": 0.12
+}

@@ -1,0 +1,20 @@
+{
+  "tier": 5,
+  "primary": "#F28AC9",
+  "accent": "#C2529A",
+  "style": "ringed",
+  "produces": {
+    "tag": "c:ingots/elementium"
+  },
+  "parents": [
+    [
+      "ergon:manasteel",
+      "ergon:emerald"
+    ],
+    [
+      "ergon:iron",
+      "ergon:emerald"
+    ]
+  ],
+  "chance": 0.12
+}

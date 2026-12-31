@@ -1,0 +1,15 @@
+{
+  "tier": 5,
+  "primary": "#41B55C",
+  "accent": "#1C5A2C",
+  "style": "ringed",
+  "produces": {
+    "tag": "c:ingots/thatldu"
+  },
+  "condense": 64,
+  "parents": [
+    "ergon:wikidium",
+    "ergon:ender"
+  ],
+  "chance": 0.08
+}

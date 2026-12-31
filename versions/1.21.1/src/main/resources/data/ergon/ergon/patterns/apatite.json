@@ -1,0 +1,14 @@
+{
+  "tier": 3,
+  "primary": "#6CC5E8",
+  "accent": "#3A8AB5",
+  "style": "barred",
+  "produces": {
+    "tag": "c:gems/apatite"
+  },
+  "parents": [
+    "ergon:lapis",
+    "ergon:clay"
+  ],
+  "chance": 0.3
+}

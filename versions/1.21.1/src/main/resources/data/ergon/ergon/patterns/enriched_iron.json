@@ -1,0 +1,14 @@
+{
+  "tier": 3,
+  "primary": "#D9D2CE",
+  "accent": "#9F8F88",
+  "style": "speckled",
+  "produces": {
+    "item": "refinedstorage:quartz_enriched_iron"
+  },
+  "parents": [
+    "ergon:iron",
+    "ergon:quartz"
+  ],
+  "chance": 0.3
+}

@@ -1,0 +1,21 @@
+{
+  "tier": 4,
+  "primary": "#1E1A1A",
+  "accent": "#4B3B52",
+  "style": "plain",
+  "produces": [
+    {
+      "fluid_tag": "forge:crude_oil",
+      "amount": 250
+    },
+    {
+      "fluid_tag": "forge:oil",
+      "amount": 250
+    }
+  ],
+  "parents": [
+    "ergon:ink",
+    "ergon:lava"
+  ],
+  "chance": 0.2
+}

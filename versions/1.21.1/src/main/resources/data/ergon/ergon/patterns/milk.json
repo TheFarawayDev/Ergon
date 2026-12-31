@@ -1,0 +1,21 @@
+{
+  "tier": 2,
+  "primary": "#FFFFFF",
+  "accent": "#3A3A3A",
+  "style": "speckled",
+  "produces": [
+    {
+      "fluid": "minecraft:milk",
+      "amount": 1000
+    },
+    {
+      "fluid_tag": "c:milk",
+      "amount": 1000
+    }
+  ],
+  "parents": [
+    "ergon:water",
+    "ergon:leather"
+  ],
+  "chance": 0.4
+}

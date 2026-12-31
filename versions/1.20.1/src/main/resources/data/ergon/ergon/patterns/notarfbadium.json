@@ -1,0 +1,14 @@
+{
+  "tier": 4,
+  "primary": "#6DB899",
+  "accent": "#35705A",
+  "style": "ringed",
+  "produces": {
+    "tag": "forge:ingots/notarfbadium"
+  },
+  "parents": [
+    "ergon:kudbebedda",
+    "ergon:gold"
+  ],
+  "chance": 0.2
+}

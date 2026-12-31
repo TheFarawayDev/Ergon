@@ -1,0 +1,15 @@
+{
+  "tier": 4,
+  "primary": "#E3E3A6",
+  "accent": "#BDBE7F",
+  "style": "speckled",
+  "produces": {
+    "item": "minecraft:end_stone",
+    "count": 2
+  },
+  "parents": [
+    "ergon:ender",
+    "ergon:cobblestone"
+  ],
+  "chance": 0.2
+}

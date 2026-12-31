@@ -1,0 +1,14 @@
+{
+  "tier": 3,
+  "primary": "#4FD13A",
+  "accent": "#23701A",
+  "style": "barred",
+  "produces": {
+    "item": "powah:uraninite"
+  },
+  "parents": [
+    "ergon:coal",
+    "ergon:glowstone"
+  ],
+  "chance": 0.3
+}

@@ -1,0 +1,19 @@
+{
+  "tier": 3,
+  "primary": "#E8DC5A",
+  "accent": "#B7A52C",
+  "style": "speckled",
+  "produces": [
+    {
+      "tag": "c:gems/sulfur"
+    },
+    {
+      "tag": "c:dusts/sulfur"
+    }
+  ],
+  "parents": [
+    "ergon:gunpowder",
+    "ergon:lava"
+  ],
+  "chance": 0.3
+}

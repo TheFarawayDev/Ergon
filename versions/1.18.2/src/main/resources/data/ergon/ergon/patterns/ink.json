@@ -1,0 +1,14 @@
+{
+  "tier": 2,
+  "primary": "#26262E",
+  "accent": "#4A4A63",
+  "style": "ringed",
+  "produces": {
+    "item": "minecraft:ink_sac"
+  },
+  "parents": [
+    "ergon:water",
+    "ergon:coal"
+  ],
+  "chance": 0.4
+}
